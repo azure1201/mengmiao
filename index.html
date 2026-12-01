@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="萌喵打卡">
-<meta name="theme-color" content="#FFF6F1">
+<meta name="theme-color" content="#FFF6F1" id="themeColor">
 <link rel="apple-touch-icon" href="data:image/png;base64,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">
 <link rel="icon" href="data:image/png;base64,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">
 <title>萌喵小筑｜七号打卡</title>
@@ -151,6 +151,40 @@ dialog h3{font-size:18px;margin-bottom:8px}
 .toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#3A2E33;color:#fff;padding:10px 16px;border-radius:12px;font-size:15px;display:flex;gap:12px;align-items:center;z-index:50;max-width:calc(100vw - 32px)}
 .toast button{color:#F7B6CA;font-weight:700;min-height:36px;white-space:nowrap;flex:none}
 .empty{color:var(--sub);text-align:center;padding:24px}
+/* themes */
+html[data-theme=green]{--bg:#F3F8F3;--soft:#E7F2EA;--soft2:#EAF0F7;--line:#D5E6DA;--text:#25332B;--sub:#5D6F64;--pink:#2C7A5C;--pinkbg:#DCEFE3;--lav:#4F67AE;--lavbg:#E6EBF8;--shadow:0 1px 2px rgba(40,90,60,.06),0 4px 14px rgba(40,90,60,.06)}
+html[data-theme=blue]{--bg:#F1F7FB;--soft:#E4EFF8;--soft2:#EEEBF8;--line:#D2E2EE;--text:#24303A;--sub:#5A6A78;--pink:#2C6A9E;--pinkbg:#DCEBF7;--lav:#6A58B5;--lavbg:#ECE8FA;--shadow:0 1px 2px rgba(40,80,120,.06),0 4px 14px rgba(40,80,120,.06)}
+html[data-theme=purple]{--bg:#F8F4FC;--soft:#F0E9F9;--soft2:#FBEAF0;--line:#E4D8F0;--text:#332B3D;--sub:#6D6380;--pink:#7449AD;--pinkbg:#EDE3FA;--lav:#A4436F;--lavbg:#FBE5EE;--shadow:0 1px 2px rgba(80,50,120,.06),0 4px 14px rgba(80,50,120,.06)}
+@media (prefers-color-scheme:dark){
+ html[data-theme=green]{--bg:#151B17;--card:#1E2621;--soft:#27322B;--soft2:#262C36;--line:#35423A;--text:#F1F7F3;--sub:rgba(241,247,243,.68);--pink:#86D3AC;--pinkbg:#21392D;--lav:#A9B8F0;--lavbg:#2B3350}
+ html[data-theme=blue]{--bg:#141A20;--card:#1C242C;--soft:#243039;--soft2:#2A2838;--line:#33414D;--text:#F0F6FA;--sub:rgba(240,246,250,.68);--pink:#8EC5F0;--pinkbg:#1F3446;--lav:#B7ABF2;--lavbg:#352F4F}
+ html[data-theme=purple]{--bg:#18151D;--card:#221E28;--soft:#2D2735;--soft2:#352830;--line:#3E3549;--text:#F6F2FA;--sub:rgba(246,242,250,.68);--pink:#C6A8F2;--pinkbg:#362A4A;--lav:#F29AB8;--lavbg:#4A2A36}
+}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:420px}
+.swatch{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0;padding:10px 8px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-size:14px}
+.swatch[aria-pressed=true]{border-color:var(--pink);font-weight:700;color:var(--pink)}
+.swatch .sw2{width:40px;height:40px;border-radius:50%;display:block;border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+/* mode toggle */
+.seg{display:flex;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;margin-bottom:12px}
+.seg button{flex:1;min-height:44px;border-radius:9px;font-weight:600;color:var(--sub)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--pink);box-shadow:var(--shadow)}
+/* solo view */
+.picker{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px;-webkit-overflow-scrolling:touch}
+.pick{flex:none;min-width:112px;min-height:60px;padding:8px 10px;border-radius:12px;border:2px solid var(--line);background:var(--card);text-align:left}
+.pick[aria-pressed=true]{border-color:var(--pink);background:var(--pinkbg)}
+.pick .nm{font-size:14px;font-weight:700;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.pick .n{font-size:12px;color:var(--sub)}
+.solohead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.slotlab{display:flex;align-items:center;gap:8px;font-weight:700;margin:16px 0 8px}
+.trows{display:grid;gap:8px}
+@media (min-width:900px){.trows{grid-template-columns:1fr 1fr}}
+.chip.trow{width:100%;min-height:56px;flex-direction:row;align-items:center;gap:10px;padding:8px 14px}
+.chip.trow .txt{display:flex;flex-direction:column;flex:1;min-width:0}
+.chip.trow .a{font-size:15px}
+.chip.trow .tp{font-size:12px;color:var(--sub)}
+.chip.trow .v{font-size:13px;text-align:right;white-space:nowrap}
+.hiddenacc{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 0}
+.hiddenacc+.hiddenacc{border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -158,7 +192,7 @@ dialog h3{font-size:18px;margin-bottom:8px}
 <div class="app">
   <header class="top">
     <img class="logo" src="data:image/png;base64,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" alt="">
-    <div><h1>萌喵小筑｜七号打卡</h1><div class="sub" id="gameday"></div></div>
+    <div><h1 id="apptitle">萌喵小筑｜七号打卡</h1><div class="sub" id="gameday"></div></div>
     <div class="right"><div class="muted" id="cdLabel">距对战结算</div><div class="countdown" id="cd">--</div></div>
   </header>
   <nav class="tabs" aria-label="主导航">
@@ -174,6 +208,8 @@ dialog h3{font-size:18px;margin-bottom:8px}
 <script>
 "use strict";
 const KEY='mengmiao-checkin-v1';
+const DEF_TITLE='萌喵小筑｜七号打卡';
+const THEMES=[{id:'pink',name:'樱花粉',c:'#F3A6BE',bg:'#FFF6F1'},{id:'green',name:'薄荷绿',c:'#8FD3AE',bg:'#F3F8F3'},{id:'blue',name:'冰雪蓝',c:'#9CCBF0',bg:'#F1F7FB'},{id:'purple',name:'薰衣草紫',c:'#C3A8EE',bg:'#F8F4FC'}];
 const ACC_COLORS={'18':'#F3A6BE','17':'#B9B0EE','14':'#F5D27A','9':'#F7B29A','8':'#E98C9E','7':'#C9A6E3','13':'#8FD3CF'};
 const SLOTS=[
  {id:'morning',name:'早上',icon:'🌅',from:5,to:11,hint:'砍价・月卡免费・折扣商店'},
@@ -185,7 +221,7 @@ const SLOTS=[
 const M=(s)=>{const ids=['18','17','14','9','8','7','13'];const o={};[...s].forEach((c,i)=>o[ids[i]]=c==='✅'||c==='Y'?'must':c==='○'||c==='o'?'opt':'none');return o};
 function defaults(){
  return {
-  version:2,
+  version:3,
   accounts:[
    {id:'18',name:'黛西',power:160,tier:'核心经营',budget:1692,note:'目前榜一，不想失去地位；活动氪满，UR参加但不升满阶。',rival:'合区榜二、榜三是淡游的氪金大佬，不刺激他们。',items:{'秘境道具':248},petCount:0,petWant:'',cardExpire:'',passExpire:'2027-01-03',powerLog:[{d:'2026-11-23',v:160}]},
    {id:'17',name:'铃兰喵',power:100,tier:'战力经营',budget:1164,note:'本区榜一，稳吃甜甜圈；星月＋秘境高档基金＋魔书满。',rival:'合区对手重氪＋活跃＋抱团。',items:{'秘境道具':105,'星愿道具':64},petCount:0,petWant:'',cardExpire:'',passExpire:'2027-01-03',powerLog:[{d:'2026-11-23',v:100}]},
@@ -226,14 +262,15 @@ function defaults(){
    {id:'a9',name:'时尚期刊',start:'2026-11-27',end:'2026-12-04',startUnknown:true,color:'#D9C7B8',accs:[],goal:'',note:'评选期至约12月3日，12月4日发刊'}
   ],
   spend:[],
-  settings:{showOpt:true}
+  settings:{showOpt:true,title:DEF_TITLE,theme:'pink',todayMode:'task',soloAcc:'18'}
  };
 }
 let S;
 try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){S=null}
 if(!S||!S.accounts){S=defaults();save()}
 function migrate(){if((S.version||1)<2){S.activities.forEach(e=>{if(e.ex===undefined)e.ex=/S6|赛季/.test(e.name)?0:1;if(e.id==='a5'&&e.start==='2026-12-02')e.start='2026-12-01';if(e.id==='a3')e.note=(e.note||'').replace('；结束后进入兑换期','')});S.version=2;save()}}
-migrate();
+function migrate3(){if((S.version||1)<3){S.settings??={};S.settings.title??=DEF_TITLE;S.settings.theme??='pink';S.settings.todayMode??='task';S.settings.soloAcc??=S.accounts[0]?.id;S.version=3;save()}}
+migrate();migrate3();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('保存失败：存储空间不足')}}
 const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -246,11 +283,21 @@ function gameDate(now=new Date()){return ymd(new Date(now.getTime()-5*3600e3))}
 function weekStart(gd){const d=parse(gd);const w=(d.getDay()+6)%7;return ymd(addDays(d,-w))}
 function daysBetween(a,b){return Math.round((parse(b)-parse(a))/864e5)}
 const acc=id=>S.accounts.find(a=>a.id===id);
+const visAcc=()=>S.accounts.filter(a=>!a.hidden);
+const accColor=a=>a.color||ACC_COLORS[a.id]||'#ccc';
+const zoneOf=id=>{const a=acc(id);return a?(a.zone||a.id):id};
+const visIds=ids=>(ids||[]).filter(id=>acc(id)&&!acc(id).hidden);
+const zones=ids=>visIds(ids).map(zoneOf).join('、');
+const ACC_PALETTE=['#F3A6BE','#B9B0EE','#F5D27A','#F7B29A','#E98C9E','#C9A6E3','#8FD3CF','#9CCBF0','#C9E59A','#D9C7B8'];
+function applyAppearance(){const th=THEMES.find(t=>t.id===S.settings.theme)||THEMES[0];
+ if(th.id==='pink')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=th.id;
+ const title=(S.settings.title||'').trim()||DEF_TITLE;$('#apptitle').textContent=title;document.title=title;
+ $('#themeColor').setAttribute('content',th.bg);const m=document.querySelector('meta[name=apple-mobile-web-app-title]');m&&m.setAttribute('content',title.split(/[｜|]/)[0].slice(0,12))}
 const exOf=e=>e.ex===undefined?1:+e.ex;
 const exEnd=e=>ymd(addDays(parse(e.end),exOf(e)));
 const md=s=>`${+s.slice(5,7)}/${+s.slice(8)}`;
 function evState(gd,e){const st=daysBetween(gd,e.start),left=daysBetween(gd,e.end),exl=daysBetween(gd,exEnd(e));if(st>0)return{k:'coming',st};if(left>=0)return{k:'on',left};if(exl>=0)return{k:'ex',exl};return{k:'past'}}
-const accLabel=a=>`${a.id} ${a.name}`;
+const accLabel=a=>`${a.zone||a.id} ${a.name}`;
 function val(gd,tid,aid){return S.checks[gd]?.[tid]?.[aid]||0}
 function setVal(gd,tid,aid,v){S.checks[gd]??={};S.checks[gd][tid]??={};if(v)S.checks[gd][tid][aid]=v;else delete S.checks[gd][tid][aid]}
 function isDone(t,v){return t.type==='count'?v>=t.target:!!v}
@@ -278,21 +325,21 @@ function viewToday(){
  const showOpt=S.settings.showOpt;
  // alerts
  const al=[];
- S.accounts.forEach(a=>{if(a.petCount>=20)al.push(`<div class="alert pink">🐾 <span><b>${esc(accLabel(a))}</b> 宠物已抽 ${a.petCount} 次，可以领SSR宠物了！到账号页点“已领取”。</span></div>`)});
+ visAcc().forEach(a=>{if(a.petCount>=20)al.push(`<div class="alert pink">🐾 <span><b>${esc(accLabel(a))}</b> 宠物已抽 ${a.petCount} 次，可以领SSR宠物了！到账号页点“已领取”。</span></div>`)});
  S.activities.forEach(e=>{const left=daysBetween(gd,e.end);const st=daysBetween(gd,e.start);const v=evState(gd,e);
-  if(left>=0&&left<=2&&st<=0&&e.accs.length)al.push(`<div class="alert">⏰ <span><b>${esc(e.name)}</b> ${left===0?'今天结束':`还剩 ${left} 天`}${exOf(e)?`，${md(exEnd(e))} 前可兑换`:''}（${e.accs.join('、')}号参加）</span></div>`);
-  if(v.k==='ex'&&e.accs.length)al.push(`<div class="alert">🎁 <span><b>${esc(e.name)}</b> 兑换期${v.exl===0?'今天截止':`还剩 ${v.exl} 天`}，记得兑换奖励（${e.accs.join('、')}号）</span></div>`);
+  if(left>=0&&left<=2&&st<=0&&visIds(e.accs).length)al.push(`<div class="alert">⏰ <span><b>${esc(e.name)}</b> ${left===0?'今天结束':`还剩 ${left} 天`}${exOf(e)?`，${md(exEnd(e))} 前可兑换`:''}（${esc(zones(e.accs))}号参加）</span></div>`);
+  if(v.k==='ex'&&visIds(e.accs).length)al.push(`<div class="alert">🎁 <span><b>${esc(e.name)}</b> 兑换期${v.exl===0?'今天截止':`还剩 ${v.exl} 天`}，记得兑换奖励（${esc(zones(e.accs))}号）</span></div>`);
   if(st>0&&st<=2)al.push(`<div class="alert pink">✨ <span><b>${esc(e.name)}</b> ${st===1?'明天':`${st}天后`}开始</span></div>`)});
  const now=new Date();if(now.getDay()===0&&now.getHours()>=12&&now.getHours()<22)al.push(`<div class="alert">🏆 <span><b>今天周日</b>，22:00 魔法对战周结算；世界寻宝周任务也看一眼。</span></div>`);
  // per account progress (must only)
- const strip=S.accounts.map(a=>{let tot=0,dn=0;S.tasks.forEach(t=>{if(t.modes[a.id]==='must'){tot++;if(isDone(t,val(gd,t.id,a.id)))dn++}});
+ const strip=visAcc().map(a=>{let tot=0,dn=0;S.tasks.forEach(t=>{if(t.modes[a.id]==='must'){tot++;if(isDone(t,val(gd,t.id,a.id)))dn++}});
   const p=tot?Math.round(dn/tot*100):0;
-  return `<div class="accmini"><div class="nm"><span class="dot" style="background:${ACC_COLORS[a.id]||'#ccc'}"></span>${esc(accLabel(a))}</div><div class="bar"><i style="width:${p}%"></i></div><div class="n">必做 ${dn}/${tot}</div></div>`}).join('');
+  return `<div class="accmini"><div class="nm"><span class="dot" style="background:${accColor(a)}"></span>${esc(accLabel(a))}</div><div class="bar"><i style="width:${p}%"></i></div><div class="n">必做 ${dn}/${tot}</div></div>`}).join('');
  const slots=SLOTS.map(sl=>{
   const tasks=S.tasks.filter(t=>t.slot===sl.id);
   let tot=0,dn=0;
   const html=tasks.map(t=>{
-   const list=S.accounts.filter(a=>t.modes[a.id]==='must'||(showOpt&&t.modes[a.id]==='opt'));
+   const list=visAcc().filter(a=>t.modes[a.id]==='must'||(showOpt&&t.modes[a.id]==='opt'));
    if(!list.length)return '';
    const chips=list.map(a=>{const v=val(gd,t.id,a.id);const done=isDone(t,v);const opt=t.modes[a.id]==='opt';
     if(!opt){tot++;if(done)dn++}
@@ -300,22 +347,48 @@ function viewToday(){
     if(t.type==='count'){sub=`${v}/${t.target}${t.max>t.target?`（上限${t.max}）`:''}`;if(t.weekly)sub+=` 周${weekSum(t.id,a.id,gd)}/${t.weekly}`}
     else if(done)sub='已完成';
     const cls=['chip',done?'done':'',(!done&&v>0)?'part':'',opt?'opt':''].join(' ');
-    return `<button class="${cls}" data-t="${t.id}" data-a="${a.id}" aria-pressed="${done}" aria-label="${esc(accLabel(a))} ${esc(t.name)} ${esc(sub)}"><span class="a"><span class="dot" style="background:${ACC_COLORS[a.id]||'#ccc'}"></span>${esc(accLabel(a))}</span><span class="v">${esc(sub)}</span></button>`}).join('');
+    return `<button class="${cls}" data-t="${t.id}" data-a="${a.id}" aria-pressed="${done}" aria-label="${esc(accLabel(a))} ${esc(t.name)} ${esc(sub)}"><span class="a"><span class="dot" style="background:${accColor(a)}"></span>${esc(accLabel(a))}</span><span class="v">${esc(sub)}</span></button>`}).join('');
    const mustL=list.filter(a=>t.modes[a.id]==='must');const allDone=mustL.every(a=>isDone(t,val(gd,t.id,a.id)));
    return `<div class="task"><div class="head"><div><div class="name">${esc(t.name)}</div>${t.tip?`<div class="tip">${esc(t.tip)}</div>`:''}</div><span class="spacer"></span>${!mustL.length?'<span class="pill">选做</span>':allDone?'<span class="pill ok">必做已完成</span>':`<button class="btn small" data-all="${t.id}">必做全部完成</button>`}</div><div class="chips">${chips}</div></div>`}).join('');
   const isOpen=openSlots.set.has(sl.id);
   return `<details class="slot ${sl.id===cur?'now':''}" data-slot="${sl.id}" ${isOpen?'open':''}><summary><span style="font-size:22px">${sl.icon}</span><div><div class="t">${sl.name}${sl.id===cur?' <span class="pill pink">现在</span>':''}</div><div class="muted">${sl.hint}</div></div><span class="chev">›</span>${tot?`<span class="pill ${dn===tot?'ok':''}">${dn}/${tot}</span>`:'<span class="pill">选做</span>'}</summary>${html}</details>`}).join('');
- return `${al.length?`<div class="alerts">${al.join('')}</div>`:''}
+ const mode=S.settings.todayMode==='acc'?'acc':'task';
+ const seg=`<div class="seg" role="group" aria-label="打卡方式"><button data-mode="task" aria-pressed="${mode==='task'}">🕒 按时段一起做</button><button data-mode="acc" aria-pressed="${mode==='acc'}">🐱 按账号单独玩</button></div>`;
+ const opts=`<div class="row"><div class="legend"><span><i class="lg"></i>没做</span><span><i class="lg done"></i>完成</span><span><i class="lg opt"></i>有空再做</span><span>计数任务：点一下＋1，长按改数字</span></div><span class="spacer"></span><label class="switch"><input type="checkbox" id="optT" ${showOpt?'checked':''}>显示“有空再做”</label></div>`;
+ if(mode==='acc')return `${al.length?`<div class="alerts">${al.join('')}</div>`:''}${seg}${viewSolo(gd,cur,showOpt)}${opts.replace('<div class="row">','<div class="row" style="margin-top:16px">')}`;
+ return `${al.length?`<div class="alerts">${al.join('')}</div>`:''}${seg}
  <div class="accstrip">${strip}</div>
  <div class="row"><div class="legend"><span><i class="lg"></i>没做</span><span><i class="lg done"></i>完成</span><span><i class="lg opt"></i>有空再做</span><span>计数任务：点一下＋1，长按改数字</span></div><span class="spacer"></span>
  <label class="switch"><input type="checkbox" id="optT" ${showOpt?'checked':''}>显示“有空再做”</label></div>
  ${slots}`;
 }
+function progressOf(a,gd){let tot=0,dn=0;S.tasks.forEach(t=>{if(t.modes[a.id]==='must'){tot++;if(isDone(t,val(gd,t.id,a.id)))dn++}});return {tot,dn}}
+function viewSolo(gd,cur,showOpt){const accs=visAcc();if(!accs.length)return '<div class="card empty">没有显示中的账号，到“账号”页新增或恢复一个吧</div>';
+ let a=acc(S.settings.soloAcc);if(!a||a.hidden)a=accs[0];
+ const picker=accs.map(x=>{const p=progressOf(x,gd);const pc=p.tot?Math.round(p.dn/p.tot*100):0;return `<button class="pick" data-pick="${x.id}" aria-pressed="${x.id===a.id}"><div class="nm"><span class="dot" style="background:${accColor(x)}"></span>${esc(accLabel(x))}</div><div class="bar"><i style="width:${pc}%"></i></div><div class="n">必做 ${p.dn}/${p.tot}${p.tot&&p.dn===p.tot?' ✓':''}</div></button>`}).join('');
+ const p=progressOf(a,gd);
+ const groups=SLOTS.map(sl=>{const ts=S.tasks.filter(t=>t.slot===sl.id&&(t.modes[a.id]==='must'||(showOpt&&t.modes[a.id]==='opt')));if(!ts.length)return '';
+  const rows=ts.map(t=>{const v=val(gd,t.id,a.id);const done=isDone(t,v);const opt=t.modes[a.id]==='opt';
+   let sub=done?'已完成':opt?'有空再做':'未完成';
+   if(t.type==='count'){sub=`${v}/${t.target}${t.max>t.target?`（上限${t.max}）`:''}`;if(t.weekly)sub+=`・周${weekSum(t.id,a.id,gd)}/${t.weekly}`}
+   const cls=['chip','trow',done?'done':'',(!done&&v>0)?'part':'',opt?'opt':''].join(' ');
+   return `<button class="${cls}" data-t="${t.id}" data-a="${a.id}" aria-pressed="${done}" aria-label="${esc(t.name)} ${esc(sub)}"><span class="txt"><span class="a">${esc(t.name)}</span>${t.tip?`<span class="tp">${esc(t.tip)}</span>`:''}</span><span class="v">${esc(sub)}</span></button>`}).join('');
+  return `<div class="slotlab"><span style="font-size:20px">${sl.icon}</span>${sl.name}${sl.id===cur?' <span class="pill pink">现在</span>':''}</div><div class="trows">${rows}</div>`}).join('');
+ const idx=accs.indexOf(a);const next=accs[(idx+1)%accs.length];
+ return `<div class="picker" aria-label="选择账号">${picker}</div>
+ <div class="card"><div class="solohead"><span class="dot" style="background:${accColor(a)};width:14px;height:14px"></span><h3 style="font-size:18px">${esc(accLabel(a))}</h3>${a.tier?`<span class="pill">${esc(a.tier)}</span>`:''}<span class="pill ${p.tot&&p.dn===p.tot?'ok':''}">必做 ${p.dn}/${p.tot}</span><span class="spacer"></span>${p.tot&&p.dn<p.tot?`<button class="btn small" data-soloall="${a.id}">本号必做全部完成</button>`:''}</div>
+ ${groups||'<div class="empty">这个号没有安排任务，可在“设置 → 任务设置”调整</div>'}
+ ${accs.length>1?`<div class="row" style="margin-top:16px"><span class="spacer"></span><button class="btn" data-pick="${next.id}">下一个号：${esc(accLabel(next))} ›</button></div>`:''}</div>`}
 function bindToday(){
+ document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{S.settings.todayMode=b.dataset.mode;save();render()});
+ document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{S.settings.soloAcc=b.dataset.pick;save();render();if(!b.classList.contains('pick'))window.scrollTo(0,0)});
+ document.querySelectorAll('[data-soloall]').forEach(b=>b.onclick=()=>{const gd=gameDate();const a=acc(b.dataset.soloall);const snap=JSON.stringify(S.checks[gd]||{});const pc=a.petCount;
+  S.tasks.forEach(t=>{if(t.modes[a.id]==='must'&&!isDone(t,val(gd,t.id,a.id))){setVal(gd,t.id,a.id,t.type==='count'?t.target:1);if(t.pet)a.petCount+=t.pet}});
+  save();render();toast(`${accLabel(a)}：必做已全部完成`,()=>{S.checks[gd]=JSON.parse(snap);a.petCount=pc;save()})});
  $('#optT').onchange=e=>{S.settings.showOpt=e.target.checked;save();render()};
  document.querySelectorAll('details.slot').forEach(d=>d.addEventListener('toggle',()=>{d.open?openSlots.set.add(d.dataset.slot):openSlots.set.delete(d.dataset.slot)}));
  document.querySelectorAll('[data-all]').forEach(b=>b.onclick=()=>{const gd=gameDate();const t=S.tasks.find(x=>x.id===b.dataset.all);const prev=JSON.stringify(S.checks[gd]?.[t.id]||{});
-  S.accounts.forEach(a=>{if(t.modes[a.id]==='must'&&!isDone(t,val(gd,t.id,a.id))){setVal(gd,t.id,a.id,t.type==='count'?t.target:1);if(t.pet)a.petCount+=t.pet}});
+  visAcc().forEach(a=>{if(t.modes[a.id]==='must'&&!isDone(t,val(gd,t.id,a.id))){setVal(gd,t.id,a.id,t.type==='count'?t.target:1);if(t.pet)a.petCount+=t.pet}});
   save();render();toast(`${t.name}：必做账号已全部完成`,()=>{const old=JSON.parse(prev);S.accounts.forEach(a=>{if(t.pet&&!old[a.id]&&val(gd,t.id,a.id))a.petCount=Math.max(0,a.petCount-t.pet)});S.checks[gd][t.id]=old;save()})});
  document.querySelectorAll('.chip').forEach(c=>{
   let timer=null,long=false;
@@ -349,9 +422,10 @@ function spark(log){if(!log||log.length<2)return '<div class="muted">记录两�
  return `<svg class="spark" viewBox="0 0 ${W} ${H}" role="img" aria-label="战力从${vs[0]}亿到${vs[vs.length-1]}亿"><polyline fill="none" stroke="var(--pink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${xy.map(p=>p.join(',')).join(' ')}"/><circle cx="${xy[xy.length-1][0]}" cy="${xy[xy.length-1][1]}" r="4" fill="var(--pink)"/></svg>`}
 function expireText(s){if(!s)return '<span class="muted">未填写</span>';if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return esc(s);const n=daysBetween(gameDate(),s);return `${+s.slice(5,7)}月${+s.slice(8)}日 <span class="pill ${n<0?'risk':n<=7?'warn':''}">${n<0?'已过期':`剩${n}天`}</span>`}
 function viewAccounts(){const gd=gameDate();
- return `<div class="grid">${S.accounts.map(a=>{let tot=0,dn=0;S.tasks.forEach(t=>{if(t.modes[a.id]==='must'){tot++;if(isDone(t,val(gd,t.id,a.id)))dn++}});
+ const hid=S.accounts.filter(a=>a.hidden);
+ return `<div class="row" style="margin-bottom:12px"><h2 style="margin:0">账号</h2><span class="spacer"></span><button class="btn primary" id="addAcc">＋ 新账号</button></div><div class="grid">${visAcc().map(a=>{let tot=0,dn=0;S.tasks.forEach(t=>{if(t.modes[a.id]==='must'){tot++;if(isDone(t,val(gd,t.id,a.id)))dn++}});
   const last=a.powerLog?.[a.powerLog.length-1];
-  return `<section class="card acc"><div class="title"><span class="dot" style="background:${ACC_COLORS[a.id]||'#ccc'};width:14px;height:14px"></span><h3>${esc(accLabel(a))}</h3><span class="pill">${esc(a.tier)}</span><span class="spacer"></span><button class="btn small ghost" data-edit="${a.id}">编辑</button></div>
+  return `<section class="card acc"><div class="title"><span class="dot" style="background:${accColor(a)};width:14px;height:14px"></span><h3>${esc(accLabel(a))}</h3>${a.tier?`<span class="pill">${esc(a.tier)}</span>`:''}<span class="spacer"></span><button class="btn small ghost" data-edit="${a.id}">编辑</button></div>
   <div class="row" style="margin-top:8px;align-items:baseline"><span class="power">${a.power}<small style="font-size:15px"> 亿</small></span><span class="muted">${last?`记录于 ${esc(last.d)}`:''}</span><span class="spacer"></span><button class="btn small" data-power="${a.id}">更新战力</button></div>
   ${spark(a.powerLog)}
   <div class="petbox"><span>🐾 宠物抽数</span><span class="big">${a.petCount}/20</span>${a.petCount>=20?'<span class="pill pink">可领SSR</span>':''}<span class="spacer"></span><button class="btn small" data-pet="${a.id}" data-n="1">+1</button><button class="btn small" data-pet="${a.id}" data-n="-1">−1</button><button class="btn small" data-petget="${a.id}">已领取</button></div>
@@ -360,26 +434,42 @@ function viewAccounts(){const gd=gameDate();
   <div class="muted">活动道具</div><div class="items">${Object.keys(a.items||{}).length?Object.entries(a.items).map(([k,v])=>`<span class="pill pink">${esc(k)} ${esc(v)}</span>`).join(''):'<span class="muted">暂无</span>'}</div>
   ${a.note?`<label class="f">定位／备注</label><div>${esc(a.note)}</div>`:''}
   ${a.rival?`<label class="f">对手情况</label><div>${esc(a.rival)}</div>`:''}
-  </section>`}).join('')}</div>`}
+  </section>`}).join('')}</div>
+ ${hid.length?`<h2>已隐藏的账号（${hid.length}）</h2><div class="card"><p class="muted" style="margin-top:0">隐藏的号不会出现在打卡、记账预算和任务设置里，记录都还在，随时可以恢复。</p>${hid.map(a=>`<div class="hiddenacc"><span class="dot" style="background:${accColor(a)}"></span><b>${esc(accLabel(a))}</b><span class="muted">${esc(a.tier||'')}</span><span class="spacer"></span><button class="btn small" data-unhide="${a.id}">恢复显示</button><button class="btn small ghost" data-delacc="${a.id}" style="color:var(--risk)">彻底删除</button></div>`).join('')}</div>`:''}`}
+function accDialog(a,isNew){const cur=a.color||accColor(a);
+ return `<h3>${isNew?'新账号':'编辑 '+esc(accLabel(a))}</h3>
+  <div class="row"><div style="flex:1"><label class="f" for="e0">区号</label><input id="e0" type="text" placeholder="例如 20" value="${esc(isNew?'':(a.zone||a.id))}"></div><div style="flex:2"><label class="f" for="e1">名字</label><input id="e1" type="text" value="${esc(a.name)}"></div></div>
+  <label class="f" for="e2">定位</label><input id="e2" type="text" placeholder="例如 有空再做" value="${esc(a.tier)}">
+  <label class="f" for="e3">月预算（元）</label><input id="e3" type="number" inputmode="numeric" value="${a.budget||0}">
+  <label class="f">颜色</label><div class="checks">${ACC_PALETTE.map(c=>`<label style="padding:0 8px"><input type="radio" name="acol" value="${c}" ${cur===c?'checked':''}><span class="dot" style="background:${c};width:18px;height:18px"></span></label>`).join('')}</div>`}
 function bindAccounts(){
+ $('#addAcc').onclick=()=>{const used=new Set(S.accounts.map(x=>accColor(x)));const a={id:'u'+Date.now(),zone:'',name:'',tier:'',budget:0,note:'',rival:'',items:{},petCount:0,petWant:'',cardExpire:'',passExpire:'',powerLog:[],power:0,color:ACC_PALETTE.find(c=>!used.has(c))||ACC_PALETTE[0]};
+  openDialog(accDialog(a,true)+`<label class="f" for="e10">当前战力（亿，可不填）</label><input id="e10" type="number" step="0.1" inputmode="decimal">
+  <label class="f" for="e11">任务安排</label><select id="e11"><option value="opt">全部“有空再做”，之后再调整</option><option value="must">全部“必做”</option>${visAcc().map(x=>`<option value="copy:${x.id}">和 ${esc(accLabel(x))} 一样</option>`).join('')}</select>
+  <div class="dlg-actions"><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">添加</button></div>`,null,
+  f=>{const g=id=>f.querySelector(id).value.trim();a.name=g('#e1');a.zone=g('#e0');if(!a.name&&!a.zone){toast('需要填区号或名字');return}a.name=a.name||'新账号';a.tier=g('#e2');a.budget=+g('#e3')||0;a.color=f.querySelector('[name=acol]:checked')?.value||a.color;
+   const pw=parseFloat(g('#e10'));if(!isNaN(pw)){a.power=pw;a.powerLog=[{d:gameDate(),v:pw}]}
+   const m=g('#e11');S.tasks.forEach(t=>{t.modes[a.id]=m.startsWith('copy:')?(t.modes[m.slice(5)]||'none'):m});
+   S.accounts.push(a);save();render();toast(`已添加 ${accLabel(a)}`)})};
+ document.querySelectorAll('[data-unhide]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.unhide);a.hidden=false;save();render();toast(`${accLabel(a)} 已恢复显示`)});
+ document.querySelectorAll('[data-delacc]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.delacc);if(!confirm(`彻底删除 ${accLabel(a)}？战力、宠物、备注都会删掉（建议先导出备份）。只想不看到的话，保持隐藏就好。`))return;
+  S.accounts=S.accounts.filter(x=>x.id!==a.id);S.tasks.forEach(t=>delete t.modes[a.id]);S.activities.forEach(e=>e.accs=e.accs.filter(id=>id!==a.id));save();render();toast('已删除')});
  document.querySelectorAll('[data-pet]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.pet);a.petCount=Math.max(0,a.petCount+ +b.dataset.n);save();render()});
  document.querySelectorAll('[data-petget]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.petget);const old=a.petCount;a.petCount=Math.max(0,a.petCount-20);save();render();toast(`${accLabel(a)}：抽数 ${old}→${a.petCount}`,()=>{a.petCount=old;save()})});
  document.querySelectorAll('[data-power]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.power);
   openDialog(`<h3>${esc(accLabel(a))}・更新战力</h3><label class="f" for="pw">当前战力（亿）</label><input id="pw" type="number" step="0.1" inputmode="decimal" value="${a.power}"><label class="f" for="pd">记录日期</label><input id="pd" type="date" value="${gameDate()}"><div class="dlg-actions"><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,null,
   f=>{const v=parseFloat(f.querySelector('#pw').value);if(isNaN(v))return;const d=f.querySelector('#pd').value||gameDate();a.power=v;a.powerLog=(a.powerLog||[]).filter(p=>p.d!==d);a.powerLog.push({d,v});a.powerLog.sort((x,y)=>x.d<y.d?-1:1);save();render()})});
  document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.edit);
-  openDialog(`<h3>编辑 ${esc(accLabel(a))}</h3>
-  <label class="f" for="e1">名字</label><input id="e1" type="text" value="${esc(a.name)}">
-  <label class="f" for="e2">定位</label><input id="e2" type="text" value="${esc(a.tier)}">
-  <label class="f" for="e3">月预算（元）</label><input id="e3" type="number" inputmode="numeric" value="${a.budget||0}">
+  openDialog(accDialog(a,false)+`
   <label class="f" for="e4">月卡到期（日期或文字）</label><input id="e4" type="text" placeholder="例如 2026-12-20" value="${esc(a.cardExpire)}">
   <label class="f" for="e5">战令到期</label><input id="e5" type="text" placeholder="例如 2027-01-03" value="${esc(a.passExpire)}">
   <label class="f" for="e6">想要的SSR宠物</label><input id="e6" type="text" value="${esc(a.petWant)}">
   <label class="f" for="e7">活动道具（每行一项：名称 数量）</label><textarea id="e7">${esc(Object.entries(a.items||{}).map(([k,v])=>k+' '+v).join('\n'))}</textarea>
   <label class="f" for="e8">定位／备注</label><textarea id="e8">${esc(a.note)}</textarea>
   <label class="f" for="e9">对手情况</label><textarea id="e9">${esc(a.rival)}</textarea>
-  <div class="dlg-actions"><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,null,
-  f=>{const g=id=>f.querySelector(id).value.trim();a.name=g('#e1')||a.name;a.tier=g('#e2');a.budget=+g('#e3')||0;a.cardExpire=g('#e4');a.passExpire=g('#e5');a.petWant=g('#e6');a.note=g('#e8');a.rival=g('#e9');
+  <div class="dlg-actions"><button type="button" class="btn ghost" id="ehide" style="color:var(--risk);margin-right:auto">🙈 隐藏这个号</button><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,
+  f=>{f.querySelector('#ehide').onclick=()=>{$('#dlg').close();a.hidden=true;save();render();toast(`已隐藏 ${accLabel(a)}，可在账号页底部恢复`,()=>{a.hidden=false;save()})}},
+  f=>{const g=id=>f.querySelector(id).value.trim();a.name=g('#e1')||a.name;a.zone=g('#e0')||a.zone||a.id;a.color=f.querySelector('[name=acol]:checked')?.value||a.color;a.tier=g('#e2');a.budget=+g('#e3')||0;a.cardExpire=g('#e4');a.passExpire=g('#e5');a.petWant=g('#e6');a.note=g('#e8');a.rival=g('#e9');
    const items={};g('#e7').split('\n').forEach(l=>{const m=l.trim().match(/^(.+?)[\s：:]+(\S+)$/);if(m)items[m[1].trim()]=isNaN(+m[2])?m[2]:+m[2]});a.items=items;save();render()})});
 }
 /* ---------- CALENDAR ---------- */
@@ -419,7 +509,7 @@ function bindCalendar(){document.querySelectorAll('[data-ev]').forEach(b=>b.oncl
  <div class="row"><div style="flex:1"><label class="f" for="v2">开始</label><input id="v2" type="date" value="${e.start}"></div><div style="flex:1"><label class="f" for="v3">结束</label><input id="v3" type="date" value="${e.end}"></div></div>
  <div class="checks" style="margin-top:6px"><label><input type="checkbox" id="v9" ${e.startUnknown?'checked':''}>开始日期未知</label><label><input type="checkbox" id="v10" ${e.endUnknown?'checked':''}>结束日期是估算</label></div>
  <label class="f" for="v11">结束后兑换期（天）</label><input id="v11" type="number" min="0" inputmode="numeric" value="${exOf(e)}">
- <label class="f">参加账号</label><div class="checks">${S.accounts.map(a=>`<label><input type="checkbox" name="acc" value="${a.id}" ${e.accs.includes(a.id)?'checked':''}>${esc(accLabel(a))}</label>`).join('')}</div>
+ <label class="f">参加账号</label><div class="checks">${S.accounts.filter(a=>!a.hidden||e.accs.includes(a.id)).map(a=>`<label><input type="checkbox" name="acc" value="${a.id}" ${e.accs.includes(a.id)?'checked':''}>${esc(accLabel(a))}</label>`).join('')}</div>
  <label class="f" for="v4">目标</label><input id="v4" type="text" placeholder="例如 满阶／上榜" value="${esc(e.goal)}">
  <label class="f" for="v5">备注</label><textarea id="v5">${esc(e.note)}</textarea>
  <label class="f">颜色</label><div class="checks">${colors.map(c=>`<label style="padding:0 8px"><input type="radio" name="col" value="${c}" ${e.color===c?'checked':''}><span class="dot" style="background:${c};width:18px;height:18px"></span></label>`).join('')}</div>
@@ -432,9 +522,9 @@ function bindCalendar(){document.querySelectorAll('[data-ev]').forEach(b=>b.oncl
 let spendMonth=gameDate().slice(0,7);
 function viewSpend(){const list=S.spend.filter(x=>x.date.startsWith(spendMonth)).sort((a,b)=>a.date<b.date?1:-1);
  const by={};list.forEach(x=>by[x.acc]=(by[x.acc]||0)+x.amount);
- const total=list.reduce((s,x)=>s+x.amount,0),budget=S.accounts.reduce((s,a)=>s+(a.budget||0),0);
+ const total=list.reduce((s,x)=>s+x.amount,0),budget=visAcc().reduce((s,a)=>s+(a.budget||0),0);
  const [y,m]=spendMonth.split('-').map(Number);
- const rows=S.accounts.map(a=>{const sp=by[a.id]||0,bd=a.budget||0;const p=bd?Math.min(100,sp/bd*100):(sp?100:0);const over=sp>bd;
+ const rows=S.accounts.filter(a=>!a.hidden||by[a.id]).map(a=>{const sp=by[a.id]||0,bd=a.budget||0;const p=bd?Math.min(100,sp/bd*100):(sp?100:0);const over=sp>bd;
   return `<div class="brow"><span>${esc(accLabel(a))}</span><div class="track"><i class="${over?'over':''}" style="width:${p}%"></i></div><span class="num">¥${sp} / ${bd?'¥'+bd:'不氪'}${over?' <span class="pill risk">超</span>':''}</span></div>`}).join('');
  return `<div class="row"><button class="btn small" id="pm" aria-label="上个月">‹</button><h2 style="margin:0">${y}年${m}月</h2><button class="btn small" id="nm" aria-label="下个月">›</button><span class="spacer"></span><button class="btn primary" id="addSp">＋ 记一笔</button></div>
  <div class="card" style="margin-top:12px"><div class="row" style="align-items:baseline"><span class="muted">本月合计</span><span class="power">¥${total}</span><span class="muted">/ 预算 ¥${budget}</span>${total>budget?'<span class="pill risk">已超预算</span>':`<span class="pill ok">还剩 ¥${budget-total}</span>`}</div>${rows}
@@ -445,7 +535,7 @@ function bindSpend(){const shift=n=>{const [y,m]=spendMonth.split('-').map(Numbe
  document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const old=S.spend;S.spend=S.spend.filter(x=>x.id!==b.dataset.del);save();render();toast('已删除',()=>{S.spend=old;save()})});
  const presets=['星月高档基金 198','星月低档基金 68','秘境高档基金 168','秘境低档基金 68','星愿高档基金 98','星愿低档基金 30','魔书基金 168','魔书基金 30','月卡＋服装店 36','战令 148'];
  $('#addSp').onclick=()=>openDialog(`<h3>记一笔</h3>
- <label class="f" for="s1">账号</label><select id="s1">${S.accounts.map(a=>`<option value="${a.id}">${esc(accLabel(a))}</option>`).join('')}</select>
+ <label class="f" for="s1">账号</label><select id="s1">${visAcc().map(a=>`<option value="${a.id}">${esc(accLabel(a))}</option>`).join('')}</select>
  <label class="f">常用项目（点一下自动填）</label><div class="checks">${presets.map(p=>`<button type="button" class="btn small" data-p="${p}">${p}</button>`).join('')}</div>
  <label class="f" for="s2">项目</label><input id="s2" type="text">
  <div class="row"><div style="flex:1"><label class="f" for="s3">金额（元）</label><input id="s3" type="number" inputmode="decimal"></div><div style="flex:1"><label class="f" for="s4">日期</label><input id="s4" type="date" value="${gameDate()}"></div></div>
@@ -454,18 +544,23 @@ function bindSpend(){const shift=n=>{const [y,m]=spendMonth.split('-').map(Numbe
  f=>{const amt=parseFloat(f.querySelector('#s3').value);if(!amt)return;S.spend.push({id:'s'+Date.now(),acc:f.querySelector('#s1').value,item:f.querySelector('#s2').value.trim()||'充值',amount:amt,date:f.querySelector('#s4').value||gameDate()});save();render()})}
 /* ---------- MORE ---------- */
 function viewMore(){const sym={must:'✅',opt:'○',none:'×'};
- return `<h2>备份</h2><div class="card"><p style="margin-top:0">数据只保存在<b>当前设备的这个浏览器</b>里。建议每周导出一次备份；换设备时，在新设备“导入”同一份备份。</p>
+ return `<h2>外观</h2><div class="card"><label class="f" for="ttl" style="margin-top:0">App 标题</label><div class="row" style="flex-wrap:nowrap"><input id="ttl" type="text" maxlength="30" value="${esc(S.settings.title||DEF_TITLE)}"><button class="btn primary" id="ttlSave" style="flex:none">保存</button></div>
+ <label class="f">主题颜色</label><div class="swatches">${THEMES.map(t=>`<button class="swatch" data-theme-pick="${t.id}" aria-pressed="${(S.settings.theme||'pink')===t.id}"><span class="sw2" style="background:${t.c}"></span>${t.name}</button>`).join('')}</div>
+ <p class="muted" style="margin-bottom:0">手机开了深色模式时，会自动换成对应的深色版。</p></div>
+ <h2>备份</h2><div class="card"><p style="margin-top:0">数据只保存在<b>当前设备的这个浏览器</b>里。建议每周导出一次备份；换设备时，在新设备“导入”同一份备份。</p>
  <div class="row"><button class="btn primary" id="exp">导出备份文件</button><button class="btn" id="cp">复制备份文本</button><label class="btn" style="display:inline-flex;align-items:center">导入备份文件<input type="file" id="imp" accept=".json,application/json,text/plain" hidden></label><button class="btn" id="paste">粘贴文本导入</button></div>
  <p class="muted">iPhone 添加到主屏幕后，主屏幕图标和 Safari 里的数据是分开的，请固定用其中一个记录。</p></div>
  <h2>任务设置</h2><div class="card"><p class="muted" style="margin-top:0">点格子切换：✅ 必做 → ○ 有空再做 → × 不做</p>
- <div class="tblwrap"><table class="list matrix"><thead><tr><th>任务</th>${S.accounts.map(a=>`<th>${esc(a.id)}<br><span class="muted">${esc(a.name)}</span></th>`).join('')}</tr></thead><tbody>
- ${S.tasks.map(t=>`<tr><td><b>${esc(t.name)}</b><br><span class="muted">${SLOTS.find(s=>s.id===t.slot).name}${t.type==='count'?`・${t.target}/${t.max}`:''}</span> <button class="btn small ghost" data-tedit="${t.id}">编辑</button></td>${S.accounts.map(a=>`<td><button class="mbtn ${t.modes[a.id]||'none'}" data-mt="${t.id}" data-ma="${a.id}" aria-label="${esc(t.name)} ${esc(accLabel(a))}">${sym[t.modes[a.id]||'none']}</button></td>`).join('')}</tr>`).join('')}
+ <div class="tblwrap"><table class="list matrix"><thead><tr><th>任务</th>${visAcc().map(a=>`<th>${esc(a.zone||a.id)}<br><span class="muted">${esc(a.name)}</span></th>`).join('')}</tr></thead><tbody>
+ ${S.tasks.map(t=>`<tr><td><b>${esc(t.name)}</b><br><span class="muted">${SLOTS.find(s=>s.id===t.slot).name}${t.type==='count'?`・${t.target}/${t.max}`:''}</span> <button class="btn small ghost" data-tedit="${t.id}">编辑</button></td>${visAcc().map(a=>`<td><button class="mbtn ${t.modes[a.id]||'none'}" data-mt="${t.id}" data-ma="${a.id}" aria-label="${esc(t.name)} ${esc(accLabel(a))}">${sym[t.modes[a.id]||'none']}</button></td>`).join('')}</tr>`).join('')}
  </tbody></table></div><div class="row" style="margin-top:12px"><button class="btn" data-tedit="new">＋ 新任务</button></div></div>
  <h2>其他</h2><div class="card"><div class="row"><button class="btn" id="clrToday">清空今天的打卡</button><button class="btn" id="reset" style="color:var(--risk)">恢复初始数据</button></div>
  <p class="muted">每天 5:00 自动换到新的一天，历史打卡会保留。世界寻宝周进度按周一 5:00 重置计算。</p></div>`}
 function download(name,text){const blob=new Blob([text],{type:'application/json'});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
-function importText(txt){try{const d=JSON.parse(txt);if(!d.accounts||!d.tasks)throw 0;if(!confirm('导入会覆盖当前数据，确定吗？'))return;S=d;save();render();toast('导入成功')}catch(e){alert('这不是有效的备份内容')}}
+function importText(txt){try{const d=JSON.parse(txt);if(!d.accounts||!d.tasks)throw 0;if(!confirm('导入会覆盖当前数据，确定吗？'))return;S=d;migrate();migrate3();save();render();toast('导入成功')}catch(e){alert('这不是有效的备份内容')}}
 function bindMore(){
+ $('#ttlSave').onclick=()=>{S.settings.title=$('#ttl').value.trim()||DEF_TITLE;save();render();toast('标题已更新')};
+ document.querySelectorAll('[data-theme-pick]').forEach(b=>b.onclick=()=>{S.settings.theme=b.dataset.themePick;save();render()});
  $('#exp').onclick=()=>download(`萌喵打卡备份-${gameDate()}.json`,JSON.stringify(S));
  $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(S));toast('已复制，可以粘贴到备忘录保存')}catch(e){openDialog(`<h3>复制备份</h3><textarea style="min-height:200px">${esc(JSON.stringify(S))}</textarea><div class="dlg-actions"><button class="btn primary" value="cancel">关闭</button></div>`)}};
  $('#imp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>importText(r.result);r.readAsText(f)};
@@ -489,7 +584,7 @@ function bindMore(){
 }
 /* ---------- ROUTER ---------- */
 const VIEWS={today:[viewToday,bindToday],accounts:[viewAccounts,bindAccounts],calendar:[viewCalendar,bindCalendar],spend:[viewSpend,bindSpend],more:[viewMore,bindMore]};
-function render(){if(!VIEWS[tab])tab='today';const y=window.scrollY;$('#view').innerHTML=VIEWS[tab][0]();VIEWS[tab][1]();document.querySelectorAll('nav.tabs button').forEach(b=>b.toggleAttribute('aria-current',false)||b.dataset.tab===tab&&b.setAttribute('aria-current','page'));tickHeader();window.scrollTo(0,y)}
+function render(){applyAppearance();if(!VIEWS[tab])tab='today';const y=window.scrollY;$('#view').innerHTML=VIEWS[tab][0]();VIEWS[tab][1]();document.querySelectorAll('nav.tabs button').forEach(b=>b.toggleAttribute('aria-current',false)||b.dataset.tab===tab&&b.setAttribute('aria-current','page'));tickHeader();window.scrollTo(0,y)}
 document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;history.replaceState(null,'','#'+tab);render();window.scrollTo(0,0)});
 let lastGd=gameDate();setInterval(()=>{if(gameDate()!==lastGd){lastGd=gameDate();render()}},60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
