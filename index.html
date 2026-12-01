@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="萌喵打卡">
+<meta name="theme-color" content="#FFF6F1">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAHMUlEQVR4nO2drZIVRxTHD6mINXkGsJhgcFCFiOAVUvhV6KhoVHTE1r4AD4CJQKQKHIYIVrJ5BgQrI7pqq3PvnJ7+Ol89/5+g2Luz092nf3O6e77ug+9fvhIAW/xgXQHgF8gBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYHEnx8XjR9ZVMMNb293JQf5ipIPDVnuUg1xGShSf7fUlRx4jn/GSwG2rf7SuQIkUqbubW+N6iOFKhXN8ZY5NnEewG//tCiAHRYhjKyFaFEMOChLNSqK0xZEcuyGLEtMygZrpSI4a/ASuj1j1DyYHRYtvTriax5ODAkaZYtbZ9XmOAoFOgUTUIhEyc9zjP+7+a1jAixybQfz29n3fHzqhpm6bbXTSKC9ycMT1o9sMP3iXg2L6sYAZFEIOiubHGmaQZzlOwhfFjw4z3IriYilb2akpiD/9+svurkyWuHMTxsXjR+YLdb+Zg8NnCllmKMmJJwf582NJM8jJsNLBt7fvy+MLFTNzhzoju4poBsWVgxr9GE8kJ3uo321QM8jDsDLSbZXji8QQU7nbETPMF1/2cgzi+bj0XLcanMrRFFaffbBAE5zK0Yq34HqrTx+BJ6Qn1JwiU6vGGhhnjulzLtu+mV667Zx0kWElx8qPlXJGYkE5yKKf1jODVpWDdHtrSTOI6MH3L18Ni+++O7CMybRUqNqG12YtVysSsy3D1UoqWmJOauXHOktZ80VsQkgRE1aQw4kWOWsoElsOh1rkRFckqhzOtciJq0g8OQJpkRNRETM5OpYqQbXI6VPEasFidp6Dk2MzcAtocU5TS03k8D6sLKlFwv9A41eOhbXI8ayIRzkOokWOT0Vs5hzmt85GRH/asexVWTAO5AAskAOwGMiBCUcf+nFD5gAs2nIgbYygHD1kDsCiKgfSxjiaMUTmACx6ciBtzEItksgcgEVJDqSNuejEE5kDsGjIgbQhgUJUkTkAC+QALOJyYEyRQzq2yByABXIAFlk5MKZIIxphZA7A4vHRhD6ePXma//jx86fjlC6E7KMJOsPKScfkKHSSbekk+chC+GGl0De7v41eujSCcmA2qoNcnGNnjppDU+7wtS1dgdhyAFECy1F/UEocvral6xBYDiAN5AAskAOwQA7AEliO+vOPEmcqbUvXIbAcQJrYctQclHIHrm3pCsSWA4gSXo7yoSl94NqWLo3gJXvlC29Hvp9D6Kr9OnIcGSE5BIcVwy8nOxS42QcYADkAC+QALJADsMg+mnB3c9u0Zrn78M/5hxfPf55Wof/z7+/XNZs9fHMpVIHx9orO+sW/NaFGjs0YbexKwJJdPyTMmNheUTnsh5XKSDVtWU+57w3NaNpSCHE5ymq3tl/TD1szaraXPpNkmTn6etr8eOomXHvN5Bhp8/R4nSeJ6WnDVXsr0ZAjxHn0h28uX727IqJX767klicTUYiq/YTUCemyavIj7pMmc1GSw3nyOLfBuR868UTmYD1w7ocCql8denJCrHueNets2Hn3f/z8afPDKcX1tfflzVV5g7+e/9ZVnX0s5aCueImasfurQSrbuysEx1xRtL90eNAPITM2+17ozr9ye7u1yJmliL0cpH5tpb7XNf2YokXOuCIGX1deuBSndlX2vtd3+7t+yw5Se6drkTOiiC85NHn25Gllf9dv2cGL69dCe76n2w8DOciNH+YomJHo88PmPIfzc2I6qJlBRC8//NHxVzgJZoOmGYkOP+yuyh44eeibkWj1w/R+jkP6oWPG35d/bn7e5IfxsHI0PzTNGPfDfs5xHD/0c8agH/Zy0JH80IfzowYXctAB/DCcamx+WJM8vMhBB/BDGi5JdHvpSA5a1w+FtNFhxm7y8CUHretHRNzJQfCjnekDSsKjHAQ/WhAyg9zKQQv5ITrhGDSjPO3wKwcR3d3cLqOIBCPnMGpwLUfiOH7M6uxZuSqAHHSMFFK+IMJtf87EUSyGHImF/ai5IMJtnzN3fhNJDlo0hZz3dNkPHTMonByJlRTherr1cwlCypEIochuDQuHe5MHEgvmwHIkkiLeLGmqVb0fagNKwubRBDnMH3rYFKLm+nghT6S+lzCj/MjCanLkqImymyEq77zqmE8M5oyyHLIvqbUl77PpokgMZC+uX2vON3dZWY6ck77scEVnWtPkh/RtIisPK65oeiagxo9xM3afkQy/WlmS3Y7XuSMVcijR+iizdPfX1Ady+CX3g/u/KJBDj473ICQPzv/VqQkmpNr0vQ1hIvWOInNoI/dmyOmlQw4DrPxoLRdy2KDvR0eJkMMMTT8ivRMMJHT86C4Fchgj7Uew95CCTaYvcUO+wRgUmKJI1Hefgxq6FYn9rQmglV1RFvm+FRALrFYAC+QALP8Bcj0rUME7180AAAAASUVORK5CYII=">
+<link rel="icon" href="data:image/png;base64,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">
+<title>萌喵小筑｜七号打卡</title>
+<style>
+:root{
+  --bg:#FFF6F1; --card:#FFFFFF; --soft:#FDEEF1; --soft2:#F4F0FA; --line:#F0DDE3;
+  --text:#3A2E33; --sub:#7A6A70; --pink:#B84A70; --pinkbg:#FBE3EA; --lav:#6B5CB8; --lavbg:#ECE8FA;
+  --ok:#2F7D55; --okbg:#E3F3EA; --warn:#A85A1F; --warnbg:#FCEBDD; --risk:#B8433A; --riskbg:#FCE6E4;
+  --r:12px; --shadow:0 1px 2px rgba(120,60,80,.06),0 4px 14px rgba(120,60,80,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#1C1719;--card:#262022;--soft:#33282C;--soft2:#2C2836;--line:#43383C;--text:#FAF3F5;--sub:rgba(250,243,245,.68);
+  --pink:#F29AB8;--pinkbg:#4A2A36;--lav:#B7ABF2;--lavbg:#352F4F;--ok:#7FCFA0;--okbg:#233A2E;--warn:#F0AE74;--warnbg:#43301F;--risk:#F29088;--riskbg:#47282A;--shadow:none}
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-text-size-adjust:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--lav);outline-offset:2px}
+.app{max-width:1120px;margin:0 auto;padding:16px 16px calc(96px + env(safe-area-inset-bottom))}
+header.top{display:flex;align-items:center;gap:12px;padding:8px 0 16px}
+.logo{width:44px;height:44px;border-radius:12px;flex:none}
+.top h1{font-size:20px;margin:0;line-height:1.3}
+.top .sub{color:var(--sub);font-size:14px}
+.top .right{margin-left:auto;text-align:right}
+.countdown{font-weight:700;color:var(--pink);font-variant-numeric:tabular-nums}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+nav.tabs button{flex:1;max-width:140px;min-height:52px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;color:var(--sub)}
+nav.tabs button .ic{font-size:20px;line-height:1}
+nav.tabs button[aria-current="page"]{color:var(--pink);background:var(--pinkbg);font-weight:600}
+@media (min-width:900px){
+  nav.tabs{position:sticky;top:0;bottom:auto;border:1px solid var(--line);border-radius:var(--r);margin-bottom:16px;padding:6px}
+  nav.tabs button{flex-direction:row;gap:8px;font-size:15px;min-height:44px}
+  .app{padding-bottom:48px}
+}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px;margin-bottom:12px}
+h2{font-size:18px;margin:24px 0 12px}
+h3{font-size:16px;margin:0}
+.muted{color:var(--sub);font-size:14px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.spacer{flex:1}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;background:var(--soft);color:var(--pink);font-weight:600;border:1px solid var(--line)}
+.btn.primary{background:var(--pink);color:#fff;border-color:var(--pink)}
+@media (prefers-color-scheme:dark){.btn.primary{color:#1C1719}}
+.btn.small{min-height:36px;padding:0 12px;font-size:14px}
+.btn.ghost{background:transparent}
+.pill{display:inline-flex;align-items:center;gap:4px;padding:2px 10px;border-radius:999px;font-size:13px;background:var(--soft2);color:var(--lav);white-space:nowrap}
+.pill.ok{background:var(--okbg);color:var(--ok)}.pill.warn{background:var(--warnbg);color:var(--warn)}.pill.risk{background:var(--riskbg);color:var(--risk)}.pill.pink{background:var(--pinkbg);color:var(--pink)}
+/* alerts */
+.alerts{display:grid;gap:8px;margin-bottom:12px}
+.alert{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:var(--r);background:var(--warnbg);color:var(--warn);font-size:15px}
+.alert.pink{background:var(--pinkbg);color:var(--pink)}
+.alert b{font-weight:700}
+/* progress strip */
+.accstrip{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-bottom:12px}
+.accmini{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.accmini .nm{font-size:14px;font-weight:600;display:flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
+.bar{height:6px;background:var(--soft);border-radius:4px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--ok);border-radius:4px}
+.accmini .n{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}
+/* slots */
+.slot{margin-bottom:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden}
+.slot>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;min-height:52px}
+.slot>summary::-webkit-details-marker{display:none}
+.slot>summary .t{font-weight:700;font-size:17px}
+.slot.now>summary{background:var(--pinkbg)}
+.slot>summary .chev{margin-left:auto;color:var(--sub);transition:transform .2s}
+.slot[open]>summary .chev{transform:rotate(90deg)}
+.task{padding:12px 16px;border-top:1px solid var(--line)}
+.task .head{display:flex;align-items:flex-start;gap:8px}
+.task .name{font-weight:600}
+.task .tip{font-size:14px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{min-height:44px;min-width:84px;padding:4px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.25;text-align:left;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.chip .a{font-size:14px;font-weight:600;display:flex;align-items:center;gap:5px}
+.chip .v{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.chip.opt{border-style:dashed}
+.chip.done{background:var(--okbg);border-color:var(--ok)}
+.chip.done .a::after{content:"✓";color:var(--ok);font-weight:800;margin-left:2px}
+.chip.part{background:var(--warnbg);border-color:var(--warn)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--sub);margin:4px 0 12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.lg{width:18px;height:14px;border-radius:4px;border:1.5px solid var(--line);display:inline-block}
+.lg.done{background:var(--okbg);border-color:var(--ok)}.lg.opt{border-style:dashed}
+.switch{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:14px;color:var(--sub)}
+.switch input{width:20px;height:20px;accent-color:var(--pink)}
+/* accounts */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+@media (max-width:380px){.grid{grid-template-columns:1fr}}
+.acc .title{display:flex;align-items:center;gap:8px}
+.acc .title h3{font-size:18px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:12px 0;font-size:15px;align-items:center}
+.kv dt{color:var(--sub)}
+.kv dd{margin:0;font-variant-numeric:tabular-nums}
+.power{font-size:26px;font-weight:700;color:var(--pink);font-variant-numeric:tabular-nums}
+.spark{width:100%;height:40px;display:block}
+.petbox{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--soft2);border-radius:10px;margin:8px 0;flex-wrap:wrap}
+.petbox .big{font-size:20px;font-weight:700;color:var(--lav);font-variant-numeric:tabular-nums}
+textarea,input[type=text],input[type=number],input[type=date],select{width:100%;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:10px 12px;min-height:44px}
+textarea{min-height:64px;resize:vertical}
+label.f{display:block;font-size:14px;color:var(--sub);margin:10px 0 4px}
+.items{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+/* calendar */
+.gantt-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card);-webkit-overflow-scrolling:touch}
+.gantt{--labw:150px;display:grid;min-width:max-content;font-size:13px}
+.gantt .hd{position:sticky;top:0;background:var(--card);text-align:center;padding:6px 0;border-bottom:1px solid var(--line);color:var(--sub);line-height:1.2}
+.gantt .hd.today{color:var(--pink);font-weight:700;background:var(--pinkbg)}
+.gantt .lab{position:sticky;left:0;z-index:2;background:var(--card);padding:6px 10px;border-right:1px solid var(--line);font-weight:600;white-space:nowrap;min-height:40px;display:flex;align-items:center}
+.gantt .cell{border-left:1px dashed var(--line);min-height:40px}
+.gantt .cell.today{background:var(--pinkbg)}
+@media (max-width:600px){.gantt{--labw:96px}.gantt .lab{white-space:normal;font-size:12px;line-height:1.3}}
+.gbar.ex{background:repeating-linear-gradient(135deg,var(--c) 0 6px,transparent 6px 11px);border:2px solid var(--c);justify-content:center;color:var(--text);padding:0 2px}
+.gbar{align-self:center;height:28px;border-radius:8px;padding:0 8px;display:flex;align-items:center;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;color:#3A2E33;margin:0 2px;z-index:1}
+.evlist .ev{display:flex;gap:12px;align-items:flex-start}
+.evlist .sw{width:6px;align-self:stretch;border-radius:3px;flex:none}
+.evlist .ev+.ev{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+/* spend */
+.brow{display:grid;grid-template-columns:96px 1fr 128px;gap:10px;align-items:center;padding:8px 0}
+.brow .track{height:12px;background:var(--soft);border-radius:6px;overflow:hidden}
+.brow .track i{display:block;height:100%;background:var(--lav);border-radius:6px}
+.brow .track i.over{background:var(--risk)}
+.brow .num{font-size:14px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+table.list{width:100%;border-collapse:collapse;font-size:15px}
+table.list td,table.list th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+table.list th{color:var(--sub);font-weight:500;font-size:14px}
+.tblwrap{overflow-x:auto}
+.matrix td,.matrix th{text-align:center!important;white-space:nowrap}
+.matrix td:first-child,.matrix th:first-child{text-align:left!important;position:sticky;left:0;background:var(--card)}
+.mbtn{min-width:44px;min-height:44px;border-radius:8px;font-size:16px}
+.mbtn.must{background:var(--okbg);color:var(--ok);font-weight:700}
+.mbtn.opt{background:var(--soft2);color:var(--lav)}
+.mbtn.none{color:var(--sub)}
+dialog{border:0;border-radius:16px;padding:0;max-width:min(520px,calc(100vw - 24px));width:100%;background:var(--card);color:var(--text);box-shadow:0 10px 40px rgba(0,0,0,.2)}
+dialog::backdrop{background:rgba(40,20,30,.35)}
+dialog form{padding:20px;max-height:86vh;overflow-y:auto}
+dialog h3{font-size:18px;margin-bottom:8px}
+.dlg-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;font-size:14px}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#3A2E33;color:#fff;padding:10px 16px;border-radius:12px;font-size:15px;display:flex;gap:12px;align-items:center;z-index:50;max-width:calc(100vw - 32px)}
+.toast button{color:#F7B6CA;font-weight:700;min-height:36px;white-space:nowrap;flex:none}
+.empty{color:var(--sub);text-align:center;padding:24px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <img class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAHMUlEQVR4nO2drZIVRxTHD6mINXkGsJhgcFCFiOAVUvhV6KhoVHTE1r4AD4CJQKQKHIYIVrJ5BgQrI7pqq3PvnJ7+Ol89/5+g2Luz092nf3O6e77ug+9fvhIAW/xgXQHgF8gBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYHEnx8XjR9ZVMMNb293JQf5ipIPDVnuUg1xGShSf7fUlRx4jn/GSwG2rf7SuQIkUqbubW+N6iOFKhXN8ZY5NnEewG//tCiAHRYhjKyFaFEMOChLNSqK0xZEcuyGLEtMygZrpSI4a/ASuj1j1DyYHRYtvTriax5ODAkaZYtbZ9XmOAoFOgUTUIhEyc9zjP+7+a1jAixybQfz29n3fHzqhpm6bbXTSKC9ycMT1o9sMP3iXg2L6sYAZFEIOiubHGmaQZzlOwhfFjw4z3IriYilb2akpiD/9+svurkyWuHMTxsXjR+YLdb+Zg8NnCllmKMmJJwf582NJM8jJsNLBt7fvy+MLFTNzhzoju4poBsWVgxr9GE8kJ3uo321QM8jDsDLSbZXji8QQU7nbETPMF1/2cgzi+bj0XLcanMrRFFaffbBAE5zK0Yq34HqrTx+BJ6Qn1JwiU6vGGhhnjulzLtu+mV667Zx0kWElx8qPlXJGYkE5yKKf1jODVpWDdHtrSTOI6MH3L18Ni+++O7CMybRUqNqG12YtVysSsy3D1UoqWmJOauXHOktZ80VsQkgRE1aQw4kWOWsoElsOh1rkRFckqhzOtciJq0g8OQJpkRNRETM5OpYqQbXI6VPEasFidp6Dk2MzcAtocU5TS03k8D6sLKlFwv9A41eOhbXI8ayIRzkOokWOT0Vs5hzmt85GRH/asexVWTAO5AAskAOwGMiBCUcf+nFD5gAs2nIgbYygHD1kDsCiKgfSxjiaMUTmACx6ciBtzEItksgcgEVJDqSNuejEE5kDsGjIgbQhgUJUkTkAC+QALOJyYEyRQzq2yByABXIAFlk5MKZIIxphZA7A4vHRhD6ePXma//jx86fjlC6E7KMJOsPKScfkKHSSbekk+chC+GGl0De7v41eujSCcmA2qoNcnGNnjppDU+7wtS1dgdhyAFECy1F/UEocvral6xBYDiAN5AAskAOwQA7AEliO+vOPEmcqbUvXIbAcQJrYctQclHIHrm3pCsSWA4gSXo7yoSl94NqWLo3gJXvlC29Hvp9D6Kr9OnIcGSE5BIcVwy8nOxS42QcYADkAC+QALJADsMg+mnB3c9u0Zrn78M/5hxfPf55Wof/z7+/XNZs9fHMpVIHx9orO+sW/NaFGjs0YbexKwJJdPyTMmNheUTnsh5XKSDVtWU+57w3NaNpSCHE5ymq3tl/TD1szaraXPpNkmTn6etr8eOomXHvN5Bhp8/R4nSeJ6WnDVXsr0ZAjxHn0h28uX727IqJX767klicTUYiq/YTUCemyavIj7pMmc1GSw3nyOLfBuR868UTmYD1w7ocCql8denJCrHueNets2Hn3f/z8afPDKcX1tfflzVV5g7+e/9ZVnX0s5aCueImasfurQSrbuysEx1xRtL90eNAPITM2+17ozr9ye7u1yJmliL0cpH5tpb7XNf2YokXOuCIGX1deuBSndlX2vtd3+7t+yw5Se6drkTOiiC85NHn25Gllf9dv2cGL69dCe76n2w8DOciNH+YomJHo88PmPIfzc2I6qJlBRC8//NHxVzgJZoOmGYkOP+yuyh44eeibkWj1w/R+jkP6oWPG35d/bn7e5IfxsHI0PzTNGPfDfs5xHD/0c8agH/Zy0JH80IfzowYXctAB/DCcamx+WJM8vMhBB/BDGi5JdHvpSA5a1w+FtNFhxm7y8CUHretHRNzJQfCjnekDSsKjHAQ/WhAyg9zKQQv5ITrhGDSjPO3wKwcR3d3cLqOIBCPnMGpwLUfiOH7M6uxZuSqAHHSMFFK+IMJtf87EUSyGHImF/ai5IMJtnzN3fhNJDlo0hZz3dNkPHTMonByJlRTherr1cwlCypEIochuDQuHe5MHEgvmwHIkkiLeLGmqVb0fagNKwubRBDnMH3rYFKLm+nghT6S+lzCj/MjCanLkqImymyEq77zqmE8M5oyyHLIvqbUl77PpokgMZC+uX2vON3dZWY6ck77scEVnWtPkh/RtIisPK65oeiagxo9xM3afkQy/WlmS3Y7XuSMVcijR+iizdPfX1Ady+CX3g/u/KJBDj473ICQPzv/VqQkmpNr0vQ1hIvWOInNoI/dmyOmlQw4DrPxoLRdy2KDvR0eJkMMMTT8ivRMMJHT86C4Fchgj7Uew95CCTaYvcUO+wRgUmKJI1Hefgxq6FYn9rQmglV1RFvm+FRALrFYAC+QALP8Bcj0rUME7180AAAAASUVORK5CYII=" alt="">
+    <div><h1>萌喵小筑｜七号打卡</h1><div class="sub" id="gameday"></div></div>
+    <div class="right"><div class="muted" id="cdLabel">距对战结算</div><div class="countdown" id="cd">--</div></div>
+  </header>
+  <nav class="tabs" aria-label="主导航">
+    <button data-tab="today"><span class="ic">🐾</span>今日</button>
+    <button data-tab="accounts"><span class="ic">🐱</span>账号</button>
+    <button data-tab="calendar"><span class="ic">📅</span>活动</button>
+    <button data-tab="spend"><span class="ic">💰</span>记账</button>
+    <button data-tab="more"><span class="ic">⚙️</span>设置</button>
+  </nav>
+  <main id="view"></main>
+</div>
+<dialog id="dlg"><form method="dialog" id="dlgForm"></form></dialog>
+<script>
+"use strict";
+const KEY='mengmiao-checkin-v1';
+const ACC_COLORS={'18':'#F3A6BE','17':'#B9B0EE','14':'#F5D27A','9':'#F7B29A','8':'#E98C9E','7':'#C9A6E3','13':'#8FD3CF'};
+const SLOTS=[
+ {id:'morning',name:'早上',icon:'🌅',from:5,to:11,hint:'砍价・月卡免费・折扣商店'},
+ {id:'noon',name:'中午',icon:'☀️',from:11,to:14,hint:'副本・寻宝・宠物'},
+ {id:'afternoon',name:'下午',icon:'🍵',from:14,to:18,hint:'补漏・服装店'},
+ {id:'evening',name:'晚上',icon:'🌙',from:18,to:22,hint:'22:00前打魔法对战'},
+ {id:'night',name:'睡前',icon:'😴',from:22,to:29,hint:'公会购买（5:00刷新前）'}
+];
+const M=(s)=>{const ids=['18','17','14','9','8','7','13'];const o={};[...s].forEach((c,i)=>o[ids[i]]=c==='✅'||c==='Y'?'must':c==='○'||c==='o'?'opt':'none');return o};
+function defaults(){
+ return {
+  version:2,
+  accounts:[
+   {id:'18',name:'黛西',power:160,tier:'核心经营',budget:1692,note:'目前榜一，不想失去地位；活动氪满，UR参加但不升满阶。',rival:'合区榜二、榜三是淡游的氪金大佬，不刺激他们。',items:{'秘境道具':248},petCount:0,petWant:'',cardExpire:'',passExpire:'2027-01-03',powerLog:[{d:'2026-11-23',v:160}]},
+   {id:'17',name:'铃兰喵',power:100,tier:'战力经营',budget:1164,note:'本区榜一，稳吃甜甜圈；星月＋秘境高档基金＋魔书满。',rival:'合区对手重氪＋活跃＋抱团。',items:{'秘境道具':105,'星愿道具':64},petCount:0,petWant:'',cardExpire:'',passExpire:'2027-01-03',powerLog:[{d:'2026-11-23',v:100}]},
+   {id:'14',name:'雏菊喵',power:5,tier:'S6重点',budget:1692,note:'S6除UR外全氪，赛季结束复盘。',rival:'合区才开始，大佬战力约为我3倍。',items:{},petCount:0,petWant:'',cardExpire:'',passExpire:'2027-01-03',powerLog:[{d:'2026-11-23',v:5}]},
+   {id:'9',name:'芙蓉喵',power:10,tier:'秘境＋甜甜圈',budget:768,note:'本区榜一，结算前上线几分钟即可；秘境高档＋魔书。',rival:'对手活跃但不太厉害。',items:{'秘境道具':27},petCount:0,petWant:'',cardExpire:'',passExpire:'2027-01-03',powerLog:[{d:'2026-11-23',v:10}]},
+   {id:'8',name:'蔷薇喵',power:35,tier:'星月＋攒秘境',budget:828,note:'S6氪星月，S7只留魔书＋战令；秘境道具攒着。',rival:'前排重氪＋活跃，后排小氪＋活跃。',items:{'秘境道具':206},petCount:0,petWant:'',cardExpire:'下赛季停氪',passExpire:'2027-01-03',powerLog:[{d:'2026-11-23',v:35}]},
+   {id:'7',name:'紫荆喵',power:1,tier:'有空再做',budget:0,note:'点赞小号，蹭公会资源；下赛季停氪。',rival:'',items:{},petCount:0,petWant:'',cardExpire:'下赛季停氪',passExpire:'2027-01-03',powerLog:[{d:'2026-11-23',v:1}]},
+   {id:'13',name:'空蝉',power:1.5,tier:'有空再做',budget:0,note:'已停氪；有独特的两套衣服。',rival:'小区竞争激烈。',items:{'秘境道具':7},petCount:0,petWant:'',cardExpire:'停氪',passExpire:'',powerLog:[{d:'2026-11-23',v:1.5}]}
+  ],
+  tasks:[
+   {id:'bargain',name:'公会砍价',slot:'morning',type:'check',tip:'早上砍，睡前再买',modes:M('✅✅✅✅✅✅✅')},
+   {id:'card',name:'月卡免费',slot:'morning',type:'check',tip:'宠物4抽・邂逅券・魔书3抽・家具3抽（打勾自动给宠物抽数+4）',modes:M('✅✅✅✅✅✅✗'),pet:4},
+   {id:'shop',name:'折扣商店',slot:'morning',type:'check',tip:'看UR券、魔书券、便宜体力',modes:M('✅✅✅✅✅✅✅')},
+   {id:'stamina',name:'消耗300体力',slot:'noon',type:'check',tip:'公会任务',modes:M('✅✅✅✅✅✅✅')},
+   {id:'petdun',name:'宠物副本',slot:'noon',type:'count',target:5,max:5,tip:'每天5次，记得换装备再打',modes:M('✅✅✅✅✅○○')},
+   {id:'daily',name:'挑战日常',slot:'noon',type:'check',tip:'每天1次',modes:M('✅✅✅○○✗✗')},
+   {id:'illusion',name:'幻境领奖',slot:'noon',type:'check',tip:'每天进去领已通关关卡的奖励',modes:M('✅✅✅○○✗✗')},
+   {id:'treasure',name:'世界寻宝',slot:'noon',type:'count',target:6,max:6,weekly:25,tip:'每天最多6个，每周要25个',modes:M('✅✅✅✅○✗✗')},
+   {id:'petplay',name:'宠物互动',slot:'noon',type:'count',target:10,max:10,tip:'每天10次，加亲密度',modes:M('✅✅✅✅✅✗✗')},
+   {id:'tryhard',name:'冒险／幻境试打',slot:'noon',type:'check',tip:'不用每天打；战力或风格值够了再试',modes:M('○○○○○✗✗')},
+   {id:'order',name:'服装店普通订单',slot:'afternoon',type:'count',target:60,max:306,tip:'日常60，上限306',modes:M('○○○○○✗✗')},
+   {id:'vip',name:'服装店VIP订单',slot:'afternoon',type:'count',target:12,max:102,tip:'日常12，上限102',modes:M('○○○○○✗✗')},
+   {id:'arena',name:'魔法对战',slot:'evening',type:'check',tip:'每天22:00结算，周日22:00周结算',modes:M('✅✅✅✅✅○○')},
+   {id:'guildcomp',name:'公会竞赛任务',slot:'evening',type:'check',tip:'',modes:M('✅✅✅✅✅✅✗')},
+   {id:'like',name:'给其他号点赞',slot:'evening',type:'check',tip:'',modes:M('○○○○○○○')},
+   {id:'buy',name:'公会购买',slot:'night',type:'check',tip:'砍到负数再买，赶在5:00刷新前',modes:M('✅✅✅✅✅✅✅')}
+  ],
+  checks:{},
+  activities:[
+   {id:'a1',name:'双UP卡池（魔法书）',start:'2026-11-28',end:'2026-12-11',startUnknown:true,color:'#F3A6BE',accs:['18','17','14','9','8'],goal:'双SSR期',note:'基金约提前3天更新；约14天一期'},
+   {id:'a2',name:'星月转盘',start:'2026-12-04',end:'2026-12-17',endUnknown:true,color:'#B9B0EE',accs:['18','17','14','8'],goal:'满阶（两期高档基金即可）',note:'结束日期按14天估算'},
+   {id:'a3',name:'秘境幻踪',start:'2026-11-21',end:'2026-12-04',startUnknown:true,color:'#8FD3CF',accs:['18','17','14','9'],goal:'满阶',note:'8号攒道具'},
+   {id:'a4',name:'星愿拾光',start:'2026-11-17',end:'2026-11-30',startUnknown:true,color:'#F5D27A',accs:['18','14'],goal:'',note:''},
+   {id:'a5',name:'海滩寻宝',start:'2026-12-01',end:'2026-12-08',color:'#9CCBF0',accs:[],goal:'',note:'暂不参加'},
+   {id:'a6',name:'潮流之旅',start:'2026-11-27',end:'2026-12-06',startUnknown:true,color:'#F7B29A',accs:[],goal:'',note:''},
+   {id:'a7',name:'心愿瓶',start:'2026-11-27',end:'2026-12-03',startUnknown:true,color:'#C9E59A',accs:[],goal:'',note:'12月4日开始下一期'},
+   {id:'a8',name:'S6赛季（战令）',start:'2026-11-01',end:'2027-01-03',startUnknown:true,ex:0,color:'#E3C5F0',accs:['18','17','14','9','8','7'],goal:'',note:'战令到期'},
+   {id:'a9',name:'时尚期刊',start:'2026-11-27',end:'2026-12-04',startUnknown:true,color:'#D9C7B8',accs:[],goal:'',note:'评选期至约12月3日，12月4日发刊'}
+  ],
+  spend:[],
+  settings:{showOpt:true}
+ };
+}
+let S;
+try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){S=null}
+if(!S||!S.accounts){S=defaults();save()}
+function migrate(){if((S.version||1)<2){S.activities.forEach(e=>{if(e.ex===undefined)e.ex=/S6|赛季/.test(e.name)?0:1;if(e.id==='a5'&&e.start==='2026-12-02')e.start='2026-12-01';if(e.id==='a3')e.note=(e.note||'').replace('；结束后进入兑换期','')});S.version=2;save()}}
+migrate();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('保存失败：存储空间不足')}}
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const WD='日一二三四五六';
+function gameDate(now=new Date()){return ymd(new Date(now.getTime()-5*3600e3))}
+function weekStart(gd){const d=parse(gd);const w=(d.getDay()+6)%7;return ymd(addDays(d,-w))}
+function daysBetween(a,b){return Math.round((parse(b)-parse(a))/864e5)}
+const acc=id=>S.accounts.find(a=>a.id===id);
+const exOf=e=>e.ex===undefined?1:+e.ex;
+const exEnd=e=>ymd(addDays(parse(e.end),exOf(e)));
+const md=s=>`${+s.slice(5,7)}/${+s.slice(8)}`;
+function evState(gd,e){const st=daysBetween(gd,e.start),left=daysBetween(gd,e.end),exl=daysBetween(gd,exEnd(e));if(st>0)return{k:'coming',st};if(left>=0)return{k:'on',left};if(exl>=0)return{k:'ex',exl};return{k:'past'}}
+const accLabel=a=>`${a.id} ${a.name}`;
+function val(gd,tid,aid){return S.checks[gd]?.[tid]?.[aid]||0}
+function setVal(gd,tid,aid,v){S.checks[gd]??={};S.checks[gd][tid]??={};if(v)S.checks[gd][tid][aid]=v;else delete S.checks[gd][tid][aid]}
+function isDone(t,v){return t.type==='count'?v>=t.target:!!v}
+function weekSum(tid,aid,gd){const ws=weekStart(gd);let s=0;for(let i=0;i<7;i++){const d=ymd(addDays(parse(ws),i));if(d>gd)break;s+=val(d,tid,aid)}return s}
+let tab=location.hash.slice(1)||'today';
+let toastTimer;
+function toast(msg,undo){document.querySelectorAll('.toast').forEach(e=>e.remove());const t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.innerHTML=`<span>${esc(msg)}</span>`;if(undo){const b=document.createElement('button');b.textContent='撤销';b.onclick=()=>{undo();t.remove();render()};t.append(b)}document.body.append(t);clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.remove(),4000)}
+function currentSlot(){const h=new Date().getHours()+new Date().getMinutes()/60;const hh=h<5?h+24:h;return SLOTS.find(s=>hh>=s.from&&hh<s.to)?.id||'night'}
+function tickHeader(){
+ const now=new Date();const gd=gameDate(now);const d=parse(gd);
+ $('#gameday').textContent=`游戏日 ${d.getMonth()+1}月${d.getDate()}日 周${WD[d.getDay()]}・5:00刷新`;
+ const t=new Date(now);t.setHours(22,0,0,0);let label='距对战结算';
+ if(now>=t){const r=new Date(now);if(now.getHours()>=5)r.setDate(r.getDate()+1);r.setHours(5,0,0,0);label='距每日刷新';t.setTime(r.getTime())}
+ else if(now.getHours()<5){const r=new Date(now);r.setHours(5,0,0,0);label='距每日刷新';t.setTime(r.getTime())}
+ else if(now.getDay()===0)label='距周结算';
+ const ms=t-now;const h=Math.floor(ms/3600e3),m=Math.floor(ms%3600e3/6e4);
+ $('#cdLabel').textContent=label;$('#cd').textContent=`${h}小时${pad(m)}分`;
+}
+setInterval(tickHeader,30000);
+/* ---------- TODAY ---------- */
+let openSlots=null;
+function viewToday(){
+ const gd=gameDate();const cur=currentSlot();
+ if(!openSlots||openSlots.gd!==gd)openSlots={gd,set:new Set([cur])};
+ const showOpt=S.settings.showOpt;
+ // alerts
+ const al=[];
+ S.accounts.forEach(a=>{if(a.petCount>=20)al.push(`<div class="alert pink">🐾 <span><b>${esc(accLabel(a))}</b> 宠物已抽 ${a.petCount} 次，可以领SSR宠物了！到账号页点“已领取”。</span></div>`)});
+ S.activities.forEach(e=>{const left=daysBetween(gd,e.end);const st=daysBetween(gd,e.start);const v=evState(gd,e);
+  if(left>=0&&left<=2&&st<=0&&e.accs.length)al.push(`<div class="alert">⏰ <span><b>${esc(e.name)}</b> ${left===0?'今天结束':`还剩 ${left} 天`}${exOf(e)?`，${md(exEnd(e))} 前可兑换`:''}（${e.accs.join('、')}号参加）</span></div>`);
+  if(v.k==='ex'&&e.accs.length)al.push(`<div class="alert">🎁 <span><b>${esc(e.name)}</b> 兑换期${v.exl===0?'今天截止':`还剩 ${v.exl} 天`}，记得兑换奖励（${e.accs.join('、')}号）</span></div>`);
+  if(st>0&&st<=2)al.push(`<div class="alert pink">✨ <span><b>${esc(e.name)}</b> ${st===1?'明天':`${st}天后`}开始</span></div>`)});
+ const now=new Date();if(now.getDay()===0&&now.getHours()>=12&&now.getHours()<22)al.push(`<div class="alert">🏆 <span><b>今天周日</b>，22:00 魔法对战周结算；世界寻宝周任务也看一眼。</span></div>`);
+ // per account progress (must only)
+ const strip=S.accounts.map(a=>{let tot=0,dn=0;S.tasks.forEach(t=>{if(t.modes[a.id]==='must'){tot++;if(isDone(t,val(gd,t.id,a.id)))dn++}});
+  const p=tot?Math.round(dn/tot*100):0;
+  return `<div class="accmini"><div class="nm"><span class="dot" style="background:${ACC_COLORS[a.id]||'#ccc'}"></span>${esc(accLabel(a))}</div><div class="bar"><i style="width:${p}%"></i></div><div class="n">必做 ${dn}/${tot}</div></div>`}).join('');
+ const slots=SLOTS.map(sl=>{
+  const tasks=S.tasks.filter(t=>t.slot===sl.id);
+  let tot=0,dn=0;
+  const html=tasks.map(t=>{
+   const list=S.accounts.filter(a=>t.modes[a.id]==='must'||(showOpt&&t.modes[a.id]==='opt'));
+   if(!list.length)return '';
+   const chips=list.map(a=>{const v=val(gd,t.id,a.id);const done=isDone(t,v);const opt=t.modes[a.id]==='opt';
+    if(!opt){tot++;if(done)dn++}
+    let sub=opt?'有空再做':'';
+    if(t.type==='count'){sub=`${v}/${t.target}${t.max>t.target?`（上限${t.max}）`:''}`;if(t.weekly)sub+=` 周${weekSum(t.id,a.id,gd)}/${t.weekly}`}
+    else if(done)sub='已完成';
+    const cls=['chip',done?'done':'',(!done&&v>0)?'part':'',opt?'opt':''].join(' ');
+    return `<button class="${cls}" data-t="${t.id}" data-a="${a.id}" aria-pressed="${done}" aria-label="${esc(accLabel(a))} ${esc(t.name)} ${esc(sub)}"><span class="a"><span class="dot" style="background:${ACC_COLORS[a.id]||'#ccc'}"></span>${esc(accLabel(a))}</span><span class="v">${esc(sub)}</span></button>`}).join('');
+   const mustL=list.filter(a=>t.modes[a.id]==='must');const allDone=mustL.every(a=>isDone(t,val(gd,t.id,a.id)));
+   return `<div class="task"><div class="head"><div><div class="name">${esc(t.name)}</div>${t.tip?`<div class="tip">${esc(t.tip)}</div>`:''}</div><span class="spacer"></span>${!mustL.length?'<span class="pill">选做</span>':allDone?'<span class="pill ok">必做已完成</span>':`<button class="btn small" data-all="${t.id}">必做全部完成</button>`}</div><div class="chips">${chips}</div></div>`}).join('');
+  const isOpen=openSlots.set.has(sl.id);
+  return `<details class="slot ${sl.id===cur?'now':''}" data-slot="${sl.id}" ${isOpen?'open':''}><summary><span style="font-size:22px">${sl.icon}</span><div><div class="t">${sl.name}${sl.id===cur?' <span class="pill pink">现在</span>':''}</div><div class="muted">${sl.hint}</div></div><span class="chev">›</span>${tot?`<span class="pill ${dn===tot?'ok':''}">${dn}/${tot}</span>`:'<span class="pill">选做</span>'}</summary>${html}</details>`}).join('');
+ return `${al.length?`<div class="alerts">${al.join('')}</div>`:''}
+ <div class="accstrip">${strip}</div>
+ <div class="row"><div class="legend"><span><i class="lg"></i>没做</span><span><i class="lg done"></i>完成</span><span><i class="lg opt"></i>有空再做</span><span>计数任务：点一下＋1，长按改数字</span></div><span class="spacer"></span>
+ <label class="switch"><input type="checkbox" id="optT" ${showOpt?'checked':''}>显示“有空再做”</label></div>
+ ${slots}`;
+}
+function bindToday(){
+ $('#optT').onchange=e=>{S.settings.showOpt=e.target.checked;save();render()};
+ document.querySelectorAll('details.slot').forEach(d=>d.addEventListener('toggle',()=>{d.open?openSlots.set.add(d.dataset.slot):openSlots.set.delete(d.dataset.slot)}));
+ document.querySelectorAll('[data-all]').forEach(b=>b.onclick=()=>{const gd=gameDate();const t=S.tasks.find(x=>x.id===b.dataset.all);const prev=JSON.stringify(S.checks[gd]?.[t.id]||{});
+  S.accounts.forEach(a=>{if(t.modes[a.id]==='must'&&!isDone(t,val(gd,t.id,a.id))){setVal(gd,t.id,a.id,t.type==='count'?t.target:1);if(t.pet)a.petCount+=t.pet}});
+  save();render();toast(`${t.name}：必做账号已全部完成`,()=>{const old=JSON.parse(prev);S.accounts.forEach(a=>{if(t.pet&&!old[a.id]&&val(gd,t.id,a.id))a.petCount=Math.max(0,a.petCount-t.pet)});S.checks[gd][t.id]=old;save()})});
+ document.querySelectorAll('.chip').forEach(c=>{
+  let timer=null,long=false;
+  const start=()=>{long=false;timer=setTimeout(()=>{long=true;editCount(c.dataset.t,c.dataset.a)},550)};
+  const cancel=()=>clearTimeout(timer);
+  c.addEventListener('pointerdown',start);['pointerup','pointerleave','pointercancel'].forEach(ev=>c.addEventListener(ev,cancel));
+  c.addEventListener('contextmenu',e=>{e.preventDefault()});
+  c.addEventListener('click',()=>{if(long)return;tapChip(c.dataset.t,c.dataset.a)});
+ });
+}
+function tapChip(tid,aid){const gd=gameDate();const t=S.tasks.find(x=>x.id===tid);const a=acc(aid);const v=val(gd,tid,aid);
+ if(t.type==='count'){if(t.max>12){editCount(tid,aid);return}
+  if(v>=t.max){toast('已达上限，长按可修改');return}setVal(gd,tid,aid,v+1)}
+ else{setVal(gd,tid,aid,v?0:1);if(t.pet){a.petCount=Math.max(0,a.petCount+(v?-t.pet:t.pet));if(!v&&a.petCount>=20)toast(`${accLabel(a)} 宠物抽数满20啦，记得领SSR！`)}}
+ save();render()}
+function editCount(tid,aid){const gd=gameDate();const t=S.tasks.find(x=>x.id===tid);const a=acc(aid);
+ if(t.type!=='count'){tapChip(tid,aid);return}
+ openDialog(`<h3>${esc(accLabel(a))}・${esc(t.name)}</h3><p class="muted">今日目标 ${t.target}，上限 ${t.max}</p>
+ <label class="f" for="cnt">完成数量</label><input id="cnt" type="number" inputmode="numeric" min="0" max="${t.max}" value="${val(gd,tid,aid)}">
+ <div class="row" style="margin-top:8px"><button type="button" class="btn small" data-set="0">清零</button><button type="button" class="btn small" data-set="${t.target}">日常 ${t.target}</button>${t.max>t.target?`<button type="button" class="btn small" data-set="${t.max}">拉满 ${t.max}</button>`:''}</div>
+ <div class="dlg-actions"><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,
+ f=>{f.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>{f.querySelector('#cnt').value=b.dataset.set})},
+ f=>{let n=Math.max(0,Math.min(t.max,parseInt(f.querySelector('#cnt').value)||0));setVal(gd,tid,aid,n);save();render()})}
+/* ---------- DIALOG ---------- */
+function openDialog(html,onOpen,onOk){const d=$('#dlg'),f=$('#dlgForm');f.innerHTML=html;f.querySelectorAll('button[value=cancel]').forEach(b=>{b.type='button';b.onclick=()=>d.close('cancel')});onOpen&&onOpen(f);
+ d.onclose=()=>{if(d.returnValue==='ok')onOk&&onOk(f)};d.returnValue='';d.showModal();const first=f.querySelector('input,textarea,select');first&&first.focus()}
+/* ---------- ACCOUNTS ---------- */
+function spark(log){if(!log||log.length<2)return '<div class="muted">记录两次以上会显示战力趋势</div>';
+ const pts=log.slice(-20);const vs=pts.map(p=>p.v);const mn=Math.min(...vs),mx=Math.max(...vs);const W=300,H=40;
+ const xy=pts.map((p,i)=>[i/(pts.length-1)*(W-8)+4,H-4-(mx===mn?0.5:(p.v-mn)/(mx-mn))*(H-8)]);
+ return `<svg class="spark" viewBox="0 0 ${W} ${H}" role="img" aria-label="战力从${vs[0]}亿到${vs[vs.length-1]}亿"><polyline fill="none" stroke="var(--pink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${xy.map(p=>p.join(',')).join(' ')}"/><circle cx="${xy[xy.length-1][0]}" cy="${xy[xy.length-1][1]}" r="4" fill="var(--pink)"/></svg>`}
+function expireText(s){if(!s)return '<span class="muted">未填写</span>';if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return esc(s);const n=daysBetween(gameDate(),s);return `${+s.slice(5,7)}月${+s.slice(8)}日 <span class="pill ${n<0?'risk':n<=7?'warn':''}">${n<0?'已过期':`剩${n}天`}</span>`}
+function viewAccounts(){const gd=gameDate();
+ return `<div class="grid">${S.accounts.map(a=>{let tot=0,dn=0;S.tasks.forEach(t=>{if(t.modes[a.id]==='must'){tot++;if(isDone(t,val(gd,t.id,a.id)))dn++}});
+  const last=a.powerLog?.[a.powerLog.length-1];
+  return `<section class="card acc"><div class="title"><span class="dot" style="background:${ACC_COLORS[a.id]||'#ccc'};width:14px;height:14px"></span><h3>${esc(accLabel(a))}</h3><span class="pill">${esc(a.tier)}</span><span class="spacer"></span><button class="btn small ghost" data-edit="${a.id}">编辑</button></div>
+  <div class="row" style="margin-top:8px;align-items:baseline"><span class="power">${a.power}<small style="font-size:15px"> 亿</small></span><span class="muted">${last?`记录于 ${esc(last.d)}`:''}</span><span class="spacer"></span><button class="btn small" data-power="${a.id}">更新战力</button></div>
+  ${spark(a.powerLog)}
+  <div class="petbox"><span>🐾 宠物抽数</span><span class="big">${a.petCount}/20</span>${a.petCount>=20?'<span class="pill pink">可领SSR</span>':''}<span class="spacer"></span><button class="btn small" data-pet="${a.id}" data-n="1">+1</button><button class="btn small" data-pet="${a.id}" data-n="-1">−1</button><button class="btn small" data-petget="${a.id}">已领取</button></div>
+  ${a.petWant?`<div class="muted">想要：${esc(a.petWant)}</div>`:''}
+  <dl class="kv"><dt>今日必做</dt><dd>${dn}/${tot}</dd><dt>月卡</dt><dd>${expireText(a.cardExpire)}</dd><dt>战令</dt><dd>${expireText(a.passExpire)}</dd><dt>月预算</dt><dd>${a.budget?`¥${a.budget}`:'不氪'}</dd></dl>
+  <div class="muted">活动道具</div><div class="items">${Object.keys(a.items||{}).length?Object.entries(a.items).map(([k,v])=>`<span class="pill pink">${esc(k)} ${esc(v)}</span>`).join(''):'<span class="muted">暂无</span>'}</div>
+  ${a.note?`<label class="f">定位／备注</label><div>${esc(a.note)}</div>`:''}
+  ${a.rival?`<label class="f">对手情况</label><div>${esc(a.rival)}</div>`:''}
+  </section>`}).join('')}</div>`}
+function bindAccounts(){
+ document.querySelectorAll('[data-pet]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.pet);a.petCount=Math.max(0,a.petCount+ +b.dataset.n);save();render()});
+ document.querySelectorAll('[data-petget]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.petget);const old=a.petCount;a.petCount=Math.max(0,a.petCount-20);save();render();toast(`${accLabel(a)}：抽数 ${old}→${a.petCount}`,()=>{a.petCount=old;save()})});
+ document.querySelectorAll('[data-power]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.power);
+  openDialog(`<h3>${esc(accLabel(a))}・更新战力</h3><label class="f" for="pw">当前战力（亿）</label><input id="pw" type="number" step="0.1" inputmode="decimal" value="${a.power}"><label class="f" for="pd">记录日期</label><input id="pd" type="date" value="${gameDate()}"><div class="dlg-actions"><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,null,
+  f=>{const v=parseFloat(f.querySelector('#pw').value);if(isNaN(v))return;const d=f.querySelector('#pd').value||gameDate();a.power=v;a.powerLog=(a.powerLog||[]).filter(p=>p.d!==d);a.powerLog.push({d,v});a.powerLog.sort((x,y)=>x.d<y.d?-1:1);save();render()})});
+ document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{const a=acc(b.dataset.edit);
+  openDialog(`<h3>编辑 ${esc(accLabel(a))}</h3>
+  <label class="f" for="e1">名字</label><input id="e1" type="text" value="${esc(a.name)}">
+  <label class="f" for="e2">定位</label><input id="e2" type="text" value="${esc(a.tier)}">
+  <label class="f" for="e3">月预算（元）</label><input id="e3" type="number" inputmode="numeric" value="${a.budget||0}">
+  <label class="f" for="e4">月卡到期（日期或文字）</label><input id="e4" type="text" placeholder="例如 2026-12-20" value="${esc(a.cardExpire)}">
+  <label class="f" for="e5">战令到期</label><input id="e5" type="text" placeholder="例如 2027-01-03" value="${esc(a.passExpire)}">
+  <label class="f" for="e6">想要的SSR宠物</label><input id="e6" type="text" value="${esc(a.petWant)}">
+  <label class="f" for="e7">活动道具（每行一项：名称 数量）</label><textarea id="e7">${esc(Object.entries(a.items||{}).map(([k,v])=>k+' '+v).join('\n'))}</textarea>
+  <label class="f" for="e8">定位／备注</label><textarea id="e8">${esc(a.note)}</textarea>
+  <label class="f" for="e9">对手情况</label><textarea id="e9">${esc(a.rival)}</textarea>
+  <div class="dlg-actions"><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,null,
+  f=>{const g=id=>f.querySelector(id).value.trim();a.name=g('#e1')||a.name;a.tier=g('#e2');a.budget=+g('#e3')||0;a.cardExpire=g('#e4');a.passExpire=g('#e5');a.petWant=g('#e6');a.note=g('#e8');a.rival=g('#e9');
+   const items={};g('#e7').split('\n').forEach(l=>{const m=l.trim().match(/^(.+?)[\s：:]+(\S+)$/);if(m)items[m[1].trim()]=isNaN(+m[2])?m[2]:+m[2]});a.items=items;save();render()})});
+}
+/* ---------- CALENDAR ---------- */
+function viewCalendar(){const gd=gameDate();const start=addDays(parse(gd),-3);const N=24;
+ const days=[...Array(N)].map((_,i)=>addDays(start,i));
+ const acts=[...S.activities].sort((a,b)=>a.end<b.end?-1:1);
+ const visible=acts.filter(e=>daysBetween(ymd(start),exEnd(e))>=0&&daysBetween(e.start,ymd(days[N-1]))>=0);
+ const colW=44;
+ let g=`<div class="gantt" style="grid-template-columns:var(--labw) repeat(${N},${colW}px)"><div class="hd lab" style="z-index:3">活动</div>`;
+ g+=days.map(d=>`<div class="hd ${ymd(d)===gd?'today':''}">${d.getDate()===1||d===days[0]?(d.getMonth()+1)+'月<br>':''}${d.getDate()}<br>${WD[d.getDay()]}</div>`).join('');
+ visible.forEach((e,ri)=>{const row=ri+2;
+  g+=`<div class="lab" style="grid-row:${row}">${esc(e.name)}</div>`;
+  days.forEach((d,i)=>g+=`<div class="cell ${ymd(d)===gd?'today':''}" style="grid-row:${row};grid-column:${i+2}"></div>`);
+  const s=Math.max(0,daysBetween(ymd(start),e.start)),en=Math.min(N-1,daysBetween(ymd(start),e.end));
+  const en0=daysBetween(ymd(start),e.end);
+  if(en0>=0)g+=`<div class="gbar" style="grid-row:${row};grid-column:${s+2}/${en+3};background:${e.color}">${e.startUnknown&&s===0?'… ':''}${esc(e.name)} 至${md(e.end)}</div>`;
+  const x0=en0+1,x1=Math.min(N-1,daysBetween(ymd(start),exEnd(e)));
+  if(exOf(e)&&x1>=Math.max(0,x0)&&x0<=N-1)g+=`<div class="gbar ex" style="grid-row:${row};grid-column:${Math.max(0,x0)+2}/${x1+3};--c:${e.color}" title="兑换期">兑换</div>`});
+ g+='</div>';
+ const group=(title,arr)=>arr.length?`<h2>${title}</h2><div class="card evlist">${arr.map(e=>{const v=evState(gd,e);
+  const status=v.k==='coming'?`<span class="pill pink">${v.st===1?'明天开始':`${v.st}天后开始`}</span>`:v.k==='past'?'<span class="pill">已结束</span>':v.k==='ex'?`<span class="pill warn">🎁 兑换期・${v.exl===0?'今天截止':`剩${v.exl}天`}</span>`:v.left<=2?`<span class="pill warn">${v.left===0?'今天结束':`剩${v.left}天`}</span>`:`<span class="pill ok">剩${v.left}天</span>`;
+  return `<div class="ev"><span class="sw" style="background:${e.color}"></span><div style="flex:1"><div class="row"><b>${esc(e.name)}</b>${status}<span class="spacer"></span><button class="btn small ghost" data-ev="${e.id}">编辑</button></div>
+  <div class="muted">活动 ${e.startUnknown?'?':md(e.start)} ～ ${md(e.end)}${e.endUnknown?'（估）':''}${exOf(e)?`｜兑换至 ${md(exEnd(e))}`:''}</div>
+  <div>${e.accs.length?'参加：'+e.accs.map(id=>acc(id)?esc(accLabel(acc(id))):id).join('、'):'<span class="muted">暂不参加</span>'}${e.goal?`｜目标：${esc(e.goal)}`:''}</div>${e.note?`<div class="muted">${esc(e.note)}</div>`:''}</div></div>`}).join('')}</div>`:'';
+ const ongoing=acts.filter(e=>evState(gd,e).k==='on');
+ const exing=acts.filter(e=>evState(gd,e).k==='ex');
+ const coming=acts.filter(e=>evState(gd,e).k==='coming').sort((a,b)=>a.start<b.start?-1:1);
+ const past=acts.filter(e=>evState(gd,e).k==='past').reverse();
+ return `<div class="row"><h2 style="margin:0">活动日历</h2><span class="spacer"></span><button class="btn primary" data-ev="new">＋ 新活动</button></div>
+ <p class="muted">左右滑动查看更多日期。“…”表示开始日期未知；斜纹格是活动结束后的兑换期。</p><div class="gantt-wrap">${g}</div>
+ ${group('兑换期（活动已结束，还能兑换奖励）',exing)}${group('进行中',ongoing)}${group('即将开始',coming)}${group('已结束',past)}`}
+function bindCalendar(){document.querySelectorAll('[data-ev]').forEach(b=>b.onclick=()=>{const isNew=b.dataset.ev==='new';
+ const e=isNew?{id:'a'+Date.now(),name:'',ex:1,start:gameDate(),end:ymd(addDays(parse(gameDate()),13)),color:'#F3A6BE',accs:[],goal:'',note:''}:S.activities.find(x=>x.id===b.dataset.ev);
+ const colors=['#F3A6BE','#B9B0EE','#8FD3CF','#F5D27A','#9CCBF0','#F7B29A','#C9E59A','#E3C5F0','#D9C7B8'];
+ openDialog(`<h3>${isNew?'新活动':'编辑活动'}</h3>
+ <label class="f" for="v1">名称</label><input id="v1" type="text" value="${esc(e.name)}" required>
+ <div class="row"><div style="flex:1"><label class="f" for="v2">开始</label><input id="v2" type="date" value="${e.start}"></div><div style="flex:1"><label class="f" for="v3">结束</label><input id="v3" type="date" value="${e.end}"></div></div>
+ <div class="checks" style="margin-top:6px"><label><input type="checkbox" id="v9" ${e.startUnknown?'checked':''}>开始日期未知</label><label><input type="checkbox" id="v10" ${e.endUnknown?'checked':''}>结束日期是估算</label></div>
+ <label class="f" for="v11">结束后兑换期（天）</label><input id="v11" type="number" min="0" inputmode="numeric" value="${exOf(e)}">
+ <label class="f">参加账号</label><div class="checks">${S.accounts.map(a=>`<label><input type="checkbox" name="acc" value="${a.id}" ${e.accs.includes(a.id)?'checked':''}>${esc(accLabel(a))}</label>`).join('')}</div>
+ <label class="f" for="v4">目标</label><input id="v4" type="text" placeholder="例如 满阶／上榜" value="${esc(e.goal)}">
+ <label class="f" for="v5">备注</label><textarea id="v5">${esc(e.note)}</textarea>
+ <label class="f">颜色</label><div class="checks">${colors.map(c=>`<label style="padding:0 8px"><input type="radio" name="col" value="${c}" ${e.color===c?'checked':''}><span class="dot" style="background:${c};width:18px;height:18px"></span></label>`).join('')}</div>
+ <div class="dlg-actions">${isNew?'':'<button type="button" class="btn ghost" id="vdel" style="color:var(--risk);margin-right:auto">删除</button>'}<button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,
+ f=>{const d=f.querySelector('#vdel');if(d)d.onclick=()=>{if(confirm('删除这个活动？')){S.activities=S.activities.filter(x=>x.id!==e.id);save();$('#dlg').close();render()}}},
+ f=>{const g=id=>f.querySelector(id).value.trim();if(!g('#v1'))return;e.name=g('#v1');e.start=g('#v2')||e.start;e.end=g('#v3')||e.end;if(e.end<e.start)[e.start,e.end]=[e.end,e.start];
+  e.startUnknown=f.querySelector('#v9').checked;e.endUnknown=f.querySelector('#v10').checked;e.ex=Math.max(0,parseInt(f.querySelector('#v11').value)||0);e.accs=[...f.querySelectorAll('[name=acc]:checked')].map(x=>x.value);e.goal=g('#v4');e.note=g('#v5');e.color=f.querySelector('[name=col]:checked')?.value||e.color;
+  if(isNew)S.activities.push(e);save();render()})})}
+/* ---------- SPEND ---------- */
+let spendMonth=gameDate().slice(0,7);
+function viewSpend(){const list=S.spend.filter(x=>x.date.startsWith(spendMonth)).sort((a,b)=>a.date<b.date?1:-1);
+ const by={};list.forEach(x=>by[x.acc]=(by[x.acc]||0)+x.amount);
+ const total=list.reduce((s,x)=>s+x.amount,0),budget=S.accounts.reduce((s,a)=>s+(a.budget||0),0);
+ const [y,m]=spendMonth.split('-').map(Number);
+ const rows=S.accounts.map(a=>{const sp=by[a.id]||0,bd=a.budget||0;const p=bd?Math.min(100,sp/bd*100):(sp?100:0);const over=sp>bd;
+  return `<div class="brow"><span>${esc(accLabel(a))}</span><div class="track"><i class="${over?'over':''}" style="width:${p}%"></i></div><span class="num">¥${sp} / ${bd?'¥'+bd:'不氪'}${over?' <span class="pill risk">超</span>':''}</span></div>`}).join('');
+ return `<div class="row"><button class="btn small" id="pm" aria-label="上个月">‹</button><h2 style="margin:0">${y}年${m}月</h2><button class="btn small" id="nm" aria-label="下个月">›</button><span class="spacer"></span><button class="btn primary" id="addSp">＋ 记一笔</button></div>
+ <div class="card" style="margin-top:12px"><div class="row" style="align-items:baseline"><span class="muted">本月合计</span><span class="power">¥${total}</span><span class="muted">/ 预算 ¥${budget}</span>${total>budget?'<span class="pill risk">已超预算</span>':`<span class="pill ok">还剩 ¥${budget-total}</span>`}</div>${rows}
+ <p class="muted" style="margin:8px 0 0">预算是按每月一次星月、一次秘境、两期魔书估算的；跨月活动会有波动。18号UR另计。可在账号页修改预算。</p></div>
+ <h2>明细</h2><div class="card">${list.length?`<div class="tblwrap"><table class="list"><thead><tr><th>日期</th><th>账号</th><th>项目</th><th>金额</th><th></th></tr></thead><tbody>${list.map(x=>`<tr><td>${esc(x.date.slice(5))}</td><td>${acc(x.acc)?esc(accLabel(acc(x.acc))):esc(x.acc)}</td><td>${esc(x.item)}</td><td>¥${x.amount}</td><td><button class="btn small ghost" data-del="${x.id}" aria-label="删除">删除</button></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">这个月还没有记账</div>'}</div>`}
+function bindSpend(){const shift=n=>{const [y,m]=spendMonth.split('-').map(Number);const d=new Date(y,m-1+n,1);spendMonth=`${d.getFullYear()}-${pad(d.getMonth()+1)}`;render()};
+ $('#pm').onclick=()=>shift(-1);$('#nm').onclick=()=>shift(1);
+ document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const old=S.spend;S.spend=S.spend.filter(x=>x.id!==b.dataset.del);save();render();toast('已删除',()=>{S.spend=old;save()})});
+ const presets=['星月高档基金 198','星月低档基金 68','秘境高档基金 168','秘境低档基金 68','星愿高档基金 98','星愿低档基金 30','魔书基金 168','魔书基金 30','月卡＋服装店 36','战令 148'];
+ $('#addSp').onclick=()=>openDialog(`<h3>记一笔</h3>
+ <label class="f" for="s1">账号</label><select id="s1">${S.accounts.map(a=>`<option value="${a.id}">${esc(accLabel(a))}</option>`).join('')}</select>
+ <label class="f">常用项目（点一下自动填）</label><div class="checks">${presets.map(p=>`<button type="button" class="btn small" data-p="${p}">${p}</button>`).join('')}</div>
+ <label class="f" for="s2">项目</label><input id="s2" type="text">
+ <div class="row"><div style="flex:1"><label class="f" for="s3">金额（元）</label><input id="s3" type="number" inputmode="decimal"></div><div style="flex:1"><label class="f" for="s4">日期</label><input id="s4" type="date" value="${gameDate()}"></div></div>
+ <div class="dlg-actions"><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,
+ f=>{f.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const m=b.dataset.p.match(/^(.*) (\d+)$/);f.querySelector('#s2').value=m[1];f.querySelector('#s3').value=m[2]})},
+ f=>{const amt=parseFloat(f.querySelector('#s3').value);if(!amt)return;S.spend.push({id:'s'+Date.now(),acc:f.querySelector('#s1').value,item:f.querySelector('#s2').value.trim()||'充值',amount:amt,date:f.querySelector('#s4').value||gameDate()});save();render()})}
+/* ---------- MORE ---------- */
+function viewMore(){const sym={must:'✅',opt:'○',none:'×'};
+ return `<h2>备份</h2><div class="card"><p style="margin-top:0">数据只保存在<b>当前设备的这个浏览器</b>里。建议每周导出一次备份；换设备时，在新设备“导入”同一份备份。</p>
+ <div class="row"><button class="btn primary" id="exp">导出备份文件</button><button class="btn" id="cp">复制备份文本</button><label class="btn" style="display:inline-flex;align-items:center">导入备份文件<input type="file" id="imp" accept=".json,application/json,text/plain" hidden></label><button class="btn" id="paste">粘贴文本导入</button></div>
+ <p class="muted">iPhone 添加到主屏幕后，主屏幕图标和 Safari 里的数据是分开的，请固定用其中一个记录。</p></div>
+ <h2>任务设置</h2><div class="card"><p class="muted" style="margin-top:0">点格子切换：✅ 必做 → ○ 有空再做 → × 不做</p>
+ <div class="tblwrap"><table class="list matrix"><thead><tr><th>任务</th>${S.accounts.map(a=>`<th>${esc(a.id)}<br><span class="muted">${esc(a.name)}</span></th>`).join('')}</tr></thead><tbody>
+ ${S.tasks.map(t=>`<tr><td><b>${esc(t.name)}</b><br><span class="muted">${SLOTS.find(s=>s.id===t.slot).name}${t.type==='count'?`・${t.target}/${t.max}`:''}</span> <button class="btn small ghost" data-tedit="${t.id}">编辑</button></td>${S.accounts.map(a=>`<td><button class="mbtn ${t.modes[a.id]||'none'}" data-mt="${t.id}" data-ma="${a.id}" aria-label="${esc(t.name)} ${esc(accLabel(a))}">${sym[t.modes[a.id]||'none']}</button></td>`).join('')}</tr>`).join('')}
+ </tbody></table></div><div class="row" style="margin-top:12px"><button class="btn" data-tedit="new">＋ 新任务</button></div></div>
+ <h2>其他</h2><div class="card"><div class="row"><button class="btn" id="clrToday">清空今天的打卡</button><button class="btn" id="reset" style="color:var(--risk)">恢复初始数据</button></div>
+ <p class="muted">每天 5:00 自动换到新的一天，历史打卡会保留。世界寻宝周进度按周一 5:00 重置计算。</p></div>`}
+function download(name,text){const blob=new Blob([text],{type:'application/json'});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
+function importText(txt){try{const d=JSON.parse(txt);if(!d.accounts||!d.tasks)throw 0;if(!confirm('导入会覆盖当前数据，确定吗？'))return;S=d;save();render();toast('导入成功')}catch(e){alert('这不是有效的备份内容')}}
+function bindMore(){
+ $('#exp').onclick=()=>download(`萌喵打卡备份-${gameDate()}.json`,JSON.stringify(S));
+ $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(S));toast('已复制，可以粘贴到备忘录保存')}catch(e){openDialog(`<h3>复制备份</h3><textarea style="min-height:200px">${esc(JSON.stringify(S))}</textarea><div class="dlg-actions"><button class="btn primary" value="cancel">关闭</button></div>`)}};
+ $('#imp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>importText(r.result);r.readAsText(f)};
+ $('#paste').onclick=()=>openDialog(`<h3>粘贴备份文本</h3><textarea id="pt" style="min-height:200px"></textarea><div class="dlg-actions"><button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">导入</button></div>`,null,f=>importText(f.querySelector('#pt').value));
+ document.querySelectorAll('[data-mt]').forEach(b=>b.onclick=()=>{const t=S.tasks.find(x=>x.id===b.dataset.mt);const order=['must','opt','none'];t.modes[b.dataset.ma]=order[(order.indexOf(t.modes[b.dataset.ma]||'none')+1)%3];save();render()});
+ document.querySelectorAll('[data-tedit]').forEach(b=>b.onclick=()=>{const isNew=b.dataset.tedit==='new';
+  const t=isNew?{id:'t'+Date.now(),name:'',slot:currentSlot(),type:'check',tip:'',modes:M('✅✅✅✅✅✗✗')}:S.tasks.find(x=>x.id===b.dataset.tedit);
+  openDialog(`<h3>${isNew?'新任务':'编辑任务'}</h3>
+  <label class="f" for="k1">名称</label><input id="k1" type="text" value="${esc(t.name)}">
+  <label class="f" for="k2">时段</label><select id="k2">${SLOTS.map(s=>`<option value="${s.id}" ${s.id===t.slot?'selected':''}>${s.name}</option>`).join('')}</select>
+  <label class="f" for="k3">打卡方式</label><select id="k3"><option value="check" ${t.type==='check'?'selected':''}>勾选</option><option value="count" ${t.type==='count'?'selected':''}>计数</option></select>
+  <div class="row"><div style="flex:1"><label class="f" for="k4">每日目标</label><input id="k4" type="number" value="${t.target||''}"></div><div style="flex:1"><label class="f" for="k5">上限</label><input id="k5" type="number" value="${t.max||''}"></div><div style="flex:1"><label class="f" for="k6">每周目标</label><input id="k6" type="number" value="${t.weekly||''}"></div></div>
+  <label class="f" for="k7">提示</label><input id="k7" type="text" value="${esc(t.tip)}">
+  <div class="dlg-actions">${isNew?'':'<button type="button" class="btn ghost" id="kdel" style="color:var(--risk);margin-right:auto">删除</button>'}<button class="btn ghost" value="cancel">取消</button><button class="btn primary" value="ok">保存</button></div>`,
+  f=>{const d=f.querySelector('#kdel');if(d)d.onclick=()=>{if(confirm('删除这个任务？历史记录也不再显示。')){S.tasks=S.tasks.filter(x=>x.id!==t.id);save();$('#dlg').close();render()}}},
+  f=>{const g=id=>f.querySelector(id).value.trim();if(!g('#k1'))return;t.name=g('#k1');t.slot=g('#k2');t.type=g('#k3');t.tip=g('#k7');
+   if(t.type==='count'){t.target=Math.max(1,+g('#k4')||1);t.max=Math.max(t.target,+g('#k5')||t.target);t.weekly=+g('#k6')||undefined}else{delete t.target;delete t.max;delete t.weekly}
+   if(isNew)S.tasks.push(t);save();render()})});
+ $('#clrToday').onclick=()=>{if(confirm('清空今天所有打卡？')){delete S.checks[gameDate()];save();render()}};
+ $('#reset').onclick=()=>{if(confirm('恢复初始数据会清除所有记录，建议先导出备份。确定吗？')){S=defaults();save();render()}};
+}
+/* ---------- ROUTER ---------- */
+const VIEWS={today:[viewToday,bindToday],accounts:[viewAccounts,bindAccounts],calendar:[viewCalendar,bindCalendar],spend:[viewSpend,bindSpend],more:[viewMore,bindMore]};
+function render(){if(!VIEWS[tab])tab='today';const y=window.scrollY;$('#view').innerHTML=VIEWS[tab][0]();VIEWS[tab][1]();document.querySelectorAll('nav.tabs button').forEach(b=>b.toggleAttribute('aria-current',false)||b.dataset.tab===tab&&b.setAttribute('aria-current','page'));tickHeader();window.scrollTo(0,y)}
+document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;history.replaceState(null,'','#'+tab);render();window.scrollTo(0,0)});
+let lastGd=gameDate();setInterval(()=>{if(gameDate()!==lastGd){lastGd=gameDate();render()}},60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
+render();
+</script>
+</body>
+</html>
